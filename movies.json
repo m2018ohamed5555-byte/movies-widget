@@ -4,7 +4,7 @@
       "id": 1300968,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "date": "2026-11-18",
-      "rating": 7.7,
+      "rating": 7.6,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "tagline": "Welcome to the Second Quarter Quell.",
       "runtime": 159,
@@ -45,32 +45,10 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 1003596,
-      "title": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "rating": 0,
-      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "tagline": "Meet your doom.",
-      "runtime": 151,
-      "runtime_text": "2h 31m",
-      "genres": "Science Fiction • Action • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
-    },
-    {
       "id": 1153576,
       "title": "Street Fighter",
       "date": "2026-10-13",
-      "rating": 6.4,
+      "rating": 6.5,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "tagline": "Ready. Set. Fight.",
       "runtime": 120,
@@ -86,6 +64,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1153576.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8"
+    },
+    {
+      "id": 1765072,
+      "title": "You Can See Everything",
+      "date": "2026-10-16",
+      "rating": 8.4,
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "tagline": "See it to believe it.",
+      "runtime": 175,
+      "runtime_text": "2h 55m",
+      "genres": "Documentary",
+      "genres_list": [
+        "Documentary"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1765072.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1765072.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U"
     }
   ],
   "trending": [
@@ -112,70 +110,26 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1765072,
-      "title": "You Can See Everything",
-      "date": "2026-10-16",
-      "rating": 8.4,
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "tagline": "See it to believe it.",
-      "runtime": 175,
-      "runtime_text": "2h 55m",
-      "genres": "Documentary",
+      "id": 1003596,
+      "title": "Avengers: Doomsday",
+      "date": "2026-12-16",
+      "rating": 0,
+      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "tagline": "Meet your doom.",
+      "runtime": 151,
+      "runtime_text": "2h 31m",
+      "genres": "Science Fiction • Action • Adventure",
       "genres_list": [
-        "Documentary"
+        "Science Fiction",
+        "Action",
+        "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1765072.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U"
-    },
-    {
-      "id": 1400940,
-      "title": "Clayface",
-      "date": "2026-10-19",
-      "rating": 7.4,
-      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "tagline": "Look fear in the face.",
-      "runtime": 109,
-      "runtime_text": "1h 49m",
-      "genres": "Horror • Thriller • Science Fiction",
-      "genres_list": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
-    },
-    {
-      "id": 1538497,
-      "title": "Hexed",
-      "date": "2026-11-25",
-      "rating": 6.5,
-      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "tagline": "Something is happening to Billie...",
-      "runtime": 103,
-      "runtime_text": "1h 43m",
-      "genres": "Adventure • Animation • Fantasy • Family • Comedy",
-      "genres_list": [
-        "Adventure",
-        "Animation",
-        "Fantasy",
-        "Family",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1538497.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U"
+      "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
     },
     {
       "id": 1458300,
@@ -197,6 +151,50 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1458300.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=F6YDzPfjH4I"
+    },
+    {
+      "id": 1538497,
+      "title": "Hexed",
+      "date": "2026-11-25",
+      "rating": 6.5,
+      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "tagline": "Something is happening to Billie...",
+      "runtime": 103,
+      "runtime_text": "1h 43m",
+      "genres": "Animation • Adventure • Fantasy • Family • Comedy",
+      "genres_list": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1538497.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U"
+    },
+    {
+      "id": 1280115,
+      "title": "Way of the Warrior Kid",
+      "date": "2026-11-24",
+      "rating": 7.9,
+      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+      "tagline": "It takes a hero to train one.",
+      "runtime": 107,
+      "runtime_text": "1h 47m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1280115.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=R1ECMLrwDYQ"
     }
   ],
   "anticipated": [
@@ -222,6 +220,26 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
+      "id": 1584720,
+      "title": "Recep Ivedik 8: On Tab",
+      "date": "2026-12-11",
+      "rating": 0,
+      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "tagline": null,
+      "runtime": 0,
+      "runtime_text": null,
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
+      "badge": null,
+      "trailer": null
+    },
+    {
       "id": 1165369,
       "title": "De Gaulle: Liberté",
       "date": "2026-06-26",
@@ -244,46 +262,25 @@
       "trailer": "https://www.youtube.com/watch?v=J6MRNchmZkY"
     },
     {
-      "id": 1176962,
-      "title": "Rose",
-      "date": "2026-04-17",
-      "rating": 7.6,
-      "overview": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
-      "tagline": null,
-      "runtime": 94,
-      "runtime_text": "1h 34m",
-      "genres": "Drama • History • War",
-      "genres_list": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1176962.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
-    },
-    {
-      "id": 1584720,
-      "title": "Recep Ivedik 8: On Tab",
-      "date": "2026-12-11",
+      "id": 1452168,
+      "title": "Behemoth!",
+      "date": "2026-12-02",
       "rating": 0,
-      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
-      "tagline": null,
-      "runtime": 0,
-      "runtime_text": null,
-      "genres": "Comedy",
+      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "tagline": "A life. In pieces.",
+      "runtime": 127,
+      "runtime_text": "2h 7m",
+      "genres": "Music • Drama",
       "genres_list": [
-        "Comedy"
+        "Music",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1452168.png",
       "badge": null,
-      "trailer": null
+      "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E"
     },
     {
       "id": 1078446,

@@ -4,7 +4,7 @@
       "id": 1300968,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "date": "2026-11-18",
-      "rating": 7.6,
+      "rating": 7.7,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "tagline": "Welcome to the Second Quarter Quell.",
       "runtime": 159,
@@ -21,6 +21,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+    },
+    {
+      "id": 1153576,
+      "title": "Street Fighter",
+      "date": "2026-10-13",
+      "rating": 6.4,
+      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "tagline": "Ready. Set. Fight.",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
+      "genres": "Action • Fantasy",
+      "genres_list": [
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1153576.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1153576.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8"
     },
     {
       "id": 1368337,
@@ -45,45 +66,24 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 1153576,
-      "title": "Street Fighter",
-      "date": "2026-10-13",
-      "rating": 6.5,
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "tagline": "Ready. Set. Fight.",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Action • Fantasy",
+      "id": 1255833,
+      "title": "Whalefall",
+      "date": "2026-10-14",
+      "rating": 6.7,
+      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "tagline": "Hold your breath.",
+      "runtime": 106,
+      "runtime_text": "1h 46m",
+      "genres": "Thriller",
       "genres_list": [
-        "Action",
-        "Fantasy"
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1153576.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1255833.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1153576.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1255833.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8"
-    },
-    {
-      "id": 1765072,
-      "title": "You Can See Everything",
-      "date": "2026-10-16",
-      "rating": 8.4,
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "tagline": "See it to believe it.",
-      "runtime": 175,
-      "runtime_text": "2h 55m",
-      "genres": "Documentary",
-      "genres_list": [
-        "Documentary"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1765072.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1765072.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U"
+      "trailer": "https://www.youtube.com/watch?v=1dyCLoB0-nA"
     }
   ],
   "trending": [
@@ -91,7 +91,7 @@
       "id": 969681,
       "title": "Spider-Man: Brand New Day",
       "date": "2026-07-29",
-      "rating": 8.5,
+      "rating": 8.4,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "tagline": "A brand new day starts now.",
       "runtime": 145,
@@ -124,7 +124,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -132,31 +132,30 @@
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
     },
     {
-      "id": 1458300,
-      "title": "The Mosquito Bowl",
-      "date": "2026-10-29",
-      "rating": 7.5,
-      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "tagline": "Trained for glory, called to war.",
-      "runtime": 129,
-      "runtime_text": "2h 9m",
-      "genres": "War • Drama",
+      "id": 1280115,
+      "title": "Way of the Warrior Kid",
+      "date": "2026-11-24",
+      "rating": 8,
+      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+      "tagline": "It takes a hero to train one.",
+      "runtime": 107,
+      "runtime_text": "1h 47m",
+      "genres": "Drama",
       "genres_list": [
-        "War",
         "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1458300.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1280115.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=F6YDzPfjH4I"
+      "trailer": "https://www.youtube.com/watch?v=R1ECMLrwDYQ"
     },
     {
       "id": 1538497,
       "title": "Hexed",
       "date": "2026-11-25",
-      "rating": 6.5,
+      "rating": 6.4,
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "tagline": "Something is happening to Billie...",
       "runtime": 103,
@@ -177,24 +176,25 @@
       "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U"
     },
     {
-      "id": 1280115,
-      "title": "Way of the Warrior Kid",
-      "date": "2026-11-24",
-      "rating": 7.9,
-      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-      "tagline": "It takes a hero to train one.",
-      "runtime": 107,
-      "runtime_text": "1h 47m",
-      "genres": "Drama",
+      "id": 1281331,
+      "title": "The Social Reckoning",
+      "date": "2026-10-07",
+      "rating": 6.9,
+      "overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
+      "tagline": "We're way past making friends.",
+      "runtime": 113,
+      "runtime_text": "1h 53m",
+      "genres": "Drama • Thriller",
       "genres_list": [
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1280115.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1281331.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=R1ECMLrwDYQ"
+      "trailer": "https://www.youtube.com/watch?v=R8ANzYpaZaY"
     }
   ],
   "anticipated": [
@@ -218,6 +218,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1170608.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
+    },
+    {
+      "id": 1078446,
+      "title": "Violent Night 2",
+      "date": "2026-12-02",
+      "rating": 0,
+      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+      "tagline": "...and to all a good fight.",
+      "runtime": 110,
+      "runtime_text": "1h 50m",
+      "genres": "Action • Comedy",
+      "genres_list": [
+        "Action",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1078446.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE"
     },
     {
       "id": 1584720,
@@ -262,46 +283,25 @@
       "trailer": "https://www.youtube.com/watch?v=J6MRNchmZkY"
     },
     {
-      "id": 1452168,
-      "title": "Behemoth!",
-      "date": "2026-12-02",
-      "rating": 0,
-      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-      "tagline": "A life. In pieces.",
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Music • Drama",
+      "id": 1412795,
+      "title": "The Spiral",
+      "date": "2026-10-08",
+      "rating": 7.5,
+      "overview": "On a stormy night in Rome, Anna arrives at her daughter Alice’s apartment with a devastating confession: their entire family history is built on a lie. Twenty years earlier, after a horrific accident that nearly cost Alice her leg, Anna claims she made a pact with a mysterious Stranger to save her. But the miracle came at a price. What she believed was a single desperate bargain has in fact unleashed a spiraling chain reaction — a domino effect of increasingly dark events that have haunted their lives ever since. Now, the Stranger has come to collect. And Anna is convinced that only Alice can break the spiral and set things right. But at what cost?",
+      "tagline": null,
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Drama • Thriller",
       "genres_list": [
-        "Music",
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/hkpxitZPz3cKQMl2g0MxzKQdtpP.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1452168.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1412795.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E"
-    },
-    {
-      "id": 1078446,
-      "title": "Violent Night 2",
-      "date": "2026-12-02",
-      "rating": 0,
-      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "tagline": "...and to all a good fight.",
-      "runtime": 110,
-      "runtime_text": "1h 50m",
-      "genres": "Action • Comedy",
-      "genres_list": [
-        "Action",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1078446.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE"
+      "trailer": "https://www.youtube.com/watch?v=OiPKYpJlRGM"
     }
   ]
 }

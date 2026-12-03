@@ -1,26 +1,26 @@
 {
   "featured": [
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.7,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
+      "id": 1003596,
+      "title": "Avengers: Doomsday",
+      "date": "2026-12-16",
+      "rating": 0,
+      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "tagline": "Meet your doom.",
+      "runtime": 151,
+      "runtime_text": "2h 31m",
       "genres": "Science Fiction • Action • Adventure",
       "genres_list": [
         "Science Fiction",
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1300968.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+      "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
     },
     {
       "id": 1153576,
@@ -69,7 +69,7 @@
       "id": 1255833,
       "title": "Whalefall",
       "date": "2026-10-14",
-      "rating": 6.7,
+      "rating": 7.1,
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "tagline": "Hold your breath.",
       "runtime": 106,
@@ -87,6 +87,28 @@
     }
   ],
   "trending": [
+    {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.6,
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
+      "genres_list": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+    },
     {
       "id": 969681,
       "title": "Spider-Man: Brand New Day",
@@ -110,91 +132,69 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1003596,
-      "title": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "rating": 0,
-      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "tagline": "Meet your doom.",
-      "runtime": 151,
-      "runtime_text": "2h 31m",
-      "genres": "Science Fiction • Action • Adventure",
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "rating": 6,
+      "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+      "tagline": "Naughty, meet nice.",
+      "runtime": 111,
+      "runtime_text": "1h 51m",
+      "genres": "Family • Comedy • Action • Fantasy",
       "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
-    },
-    {
-      "id": 1280115,
-      "title": "Way of the Warrior Kid",
-      "date": "2026-11-24",
-      "rating": 8,
-      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-      "tagline": "It takes a hero to train one.",
-      "runtime": 107,
-      "runtime_text": "1h 47m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1280115.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=R1ECMLrwDYQ"
-    },
-    {
-      "id": 1538497,
-      "title": "Hexed",
-      "date": "2026-11-25",
-      "rating": 6.4,
-      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "tagline": "Something is happening to Billie...",
-      "runtime": 103,
-      "runtime_text": "1h 43m",
-      "genres": "Animation • Adventure • Fantasy • Family • Comedy",
-      "genres_list": [
-        "Animation",
-        "Adventure",
-        "Fantasy",
         "Family",
-        "Comedy"
+        "Comedy",
+        "Action",
+        "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1538497.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U"
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
     },
     {
-      "id": 1281331,
-      "title": "The Social Reckoning",
-      "date": "2026-10-07",
-      "rating": 6.9,
-      "overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
-      "tagline": "We're way past making friends.",
-      "runtime": 113,
-      "runtime_text": "1h 53m",
-      "genres": "Drama • Thriller",
+      "id": 1765072,
+      "title": "You Can See Everything",
+      "date": "2026-10-16",
+      "rating": 8.4,
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "tagline": "See it to believe it.",
+      "runtime": 175,
+      "runtime_text": "2h 55m",
+      "genres": "Documentary",
       "genres_list": [
-        "Drama",
-        "Thriller"
+        "Documentary"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1281331.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1765072.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=R8ANzYpaZaY"
+      "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U"
+    },
+    {
+      "id": 1400940,
+      "title": "Clayface",
+      "date": "2026-10-19",
+      "rating": 7.4,
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "tagline": "Look fear in the face.",
+      "runtime": 109,
+      "runtime_text": "1h 49m",
+      "genres": "Horror • Thriller • Science Fiction",
+      "genres_list": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     }
   ],
   "anticipated": [
@@ -220,27 +220,6 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
-      "id": 1078446,
-      "title": "Violent Night 2",
-      "date": "2026-12-02",
-      "rating": 0,
-      "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "tagline": "...and to all a good fight.",
-      "runtime": 110,
-      "runtime_text": "1h 50m",
-      "genres": "Action • Comedy",
-      "genres_list": [
-        "Action",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1078446.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE"
-    },
-    {
       "id": 1584720,
       "title": "Recep Ivedik 8: On Tab",
       "date": "2026-12-11",
@@ -259,28 +238,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
       "badge": null,
       "trailer": null
-    },
-    {
-      "id": 1165369,
-      "title": "De Gaulle: Liberté",
-      "date": "2026-06-26",
-      "rating": 7.9,
-      "overview": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
-      "tagline": null,
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Drama • War • History",
-      "genres_list": [
-        "Drama",
-        "War",
-        "History"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/297x0HIqSCp19pN9wlduK9PONRv.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1165369.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=J6MRNchmZkY"
     },
     {
       "id": 1412795,
@@ -302,6 +259,48 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1412795.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=OiPKYpJlRGM"
+    },
+    {
+      "id": 1301248,
+      "title": "In the Two Family",
+      "date": "2026-12-03",
+      "rating": 0,
+      "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+      "tagline": null,
+      "runtime": 137,
+      "runtime_text": "2h 17m",
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": null
+    },
+    {
+      "id": 1176962,
+      "title": "Rose",
+      "date": "2026-04-17",
+      "rating": 7.7,
+      "overview": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
+      "tagline": null,
+      "runtime": 94,
+      "runtime_text": "1h 34m",
+      "genres": "Drama • History • War",
+      "genres_list": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1176962.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
     }
   ]
 }

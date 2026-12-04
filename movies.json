@@ -15,7 +15,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -69,7 +69,7 @@
       "id": 1255833,
       "title": "Whalefall",
       "date": "2026-10-14",
-      "rating": 7.2,
+      "rating": 7.1,
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "tagline": "Hold your breath.",
       "runtime": 106,
@@ -87,28 +87,6 @@
     }
   ],
   "trending": [
-    {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.7,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Science Fiction • Action • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
-    },
     {
       "id": 969681,
       "title": "Spider-Man: Brand New Day",
@@ -132,6 +110,51 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.7,
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
+      "genres_list": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+    },
+    {
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "rating": 6.1,
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "tagline": "Naughty, meet nice.",
+      "runtime": 114,
+      "runtime_text": "1h 54m",
+      "genres": "Family • Comedy • Action • Fantasy",
+      "genres_list": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
+    },
+    {
       "id": 1400940,
       "title": "Clayface",
       "date": "2026-10-19",
@@ -152,29 +175,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
-    },
-    {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "date": "2026-12-02",
-      "rating": 6,
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "tagline": "Naughty, meet nice.",
-      "runtime": 114,
-      "runtime_text": "1h 54m",
-      "genres": "Family • Comedy • Action • Fantasy",
-      "genres_list": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
     },
     {
       "id": 1170608,
@@ -200,26 +200,6 @@
   ],
   "anticipated": [
     {
-      "id": 1584720,
-      "title": "Recep Ivedik 8: On Tab",
-      "date": "2026-12-11",
-      "rating": 0,
-      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
-      "tagline": null,
-      "runtime": 0,
-      "runtime_text": null,
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
-      "badge": null,
-      "trailer": null
-    },
-    {
       "id": 1379537,
       "title": "The Gallerist",
       "date": "2026-12-04",
@@ -239,6 +219,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1379537.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA"
+    },
+    {
+      "id": 1584720,
+      "title": "Recep Ivedik 8: On Tab",
+      "date": "2026-12-11",
+      "rating": 0,
+      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "tagline": null,
+      "runtime": 0,
+      "runtime_text": null,
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
+      "badge": null,
+      "trailer": null
     },
     {
       "id": 1412795,
@@ -262,6 +262,28 @@
       "trailer": "https://www.youtube.com/watch?v=OiPKYpJlRGM"
     },
     {
+      "id": 1519780,
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "date": "2026-12-04",
+      "rating": 0,
+      "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+      "tagline": "Get ready for a holiday vacay the wimpy way.",
+      "runtime": 73,
+      "runtime_text": "1h 13m",
+      "genres": "Animation • Comedy • Family",
+      "genres_list": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1519780.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=O8JuMijNEAU"
+    },
+    {
       "id": 1176962,
       "title": "Rose",
       "date": "2026-04-17",
@@ -282,26 +304,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1176962.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
-    },
-    {
-      "id": 1154730,
-      "title": "La Gradiva",
-      "date": "2026-10-21",
-      "rating": 7.2,
-      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-      "tagline": null,
-      "runtime": 145,
-      "runtime_text": "2h 25m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
     }
   ]
 }

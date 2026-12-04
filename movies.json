@@ -7,15 +7,15 @@
       "rating": 0,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
-      "runtime": 151,
-      "runtime_text": "2h 31m",
+      "runtime": 152,
+      "runtime_text": "2h 32m",
       "genres": "Science Fiction • Action • Adventure",
       "genres_list": [
         "Science Fiction",
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -69,7 +69,7 @@
       "id": 1255833,
       "title": "Whalefall",
       "date": "2026-10-14",
-      "rating": 7.1,
+      "rating": 7.2,
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "tagline": "Hold your breath.",
       "runtime": 106,
@@ -91,7 +91,7 @@
       "id": 1300968,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "date": "2026-11-18",
-      "rating": 7.6,
+      "rating": 7.7,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "tagline": "Welcome to the Second Quarter Quell.",
       "runtime": 159,
@@ -132,53 +132,10 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "date": "2026-12-02",
-      "rating": 6,
-      "overview": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
-      "tagline": "Naughty, meet nice.",
-      "runtime": 111,
-      "runtime_text": "1h 51m",
-      "genres": "Family • Comedy • Action • Fantasy",
-      "genres_list": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
-    },
-    {
-      "id": 1765072,
-      "title": "You Can See Everything",
-      "date": "2026-10-16",
-      "rating": 8.4,
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "tagline": "See it to believe it.",
-      "runtime": 175,
-      "runtime_text": "2h 55m",
-      "genres": "Documentary",
-      "genres_list": [
-        "Documentary"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1765072.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U"
-    },
-    {
       "id": 1400940,
       "title": "Clayface",
       "date": "2026-10-19",
-      "rating": 7.4,
+      "rating": 7.5,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "tagline": "Look fear in the face.",
       "runtime": 109,
@@ -195,9 +152,30 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
-    }
-  ],
-  "anticipated": [
+    },
+    {
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "rating": 6,
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "tagline": "Naughty, meet nice.",
+      "runtime": 114,
+      "runtime_text": "1h 54m",
+      "genres": "Family • Comedy • Action • Fantasy",
+      "genres_list": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
+    },
     {
       "id": 1170608,
       "title": "Dune: Part Three",
@@ -205,8 +183,8 @@
       "rating": 0,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "tagline": "The epic conclusion.",
-      "runtime": 150,
-      "runtime_text": "2h 30m",
+      "runtime": 151,
+      "runtime_text": "2h 31m",
       "genres": "Science Fiction • Adventure",
       "genres_list": [
         "Science Fiction",
@@ -218,7 +196,9 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1170608.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
-    },
+    }
+  ],
+  "anticipated": [
     {
       "id": 1584720,
       "title": "Recep Ivedik 8: On Tab",
@@ -238,6 +218,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
       "badge": null,
       "trailer": null
+    },
+    {
+      "id": 1379537,
+      "title": "The Gallerist",
+      "date": "2026-12-04",
+      "rating": 0,
+      "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "tagline": "Lie, cheat and deal.",
+      "runtime": 94,
+      "runtime_text": "1h 34m",
+      "genres": "Comedy • Drama",
+      "genres_list": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1379537.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA"
     },
     {
       "id": 1412795,
@@ -261,26 +262,6 @@
       "trailer": "https://www.youtube.com/watch?v=OiPKYpJlRGM"
     },
     {
-      "id": 1301248,
-      "title": "In the Two Family",
-      "date": "2026-12-03",
-      "rating": 0,
-      "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-      "tagline": null,
-      "runtime": 137,
-      "runtime_text": "2h 17m",
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": null
-    },
-    {
       "id": 1176962,
       "title": "Rose",
       "date": "2026-04-17",
@@ -301,6 +282,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1176962.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
+    },
+    {
+      "id": 1154730,
+      "title": "La Gradiva",
+      "date": "2026-10-21",
+      "rating": 7.2,
+      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+      "tagline": null,
+      "runtime": 145,
+      "runtime_text": "2h 25m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
     }
   ]
 }

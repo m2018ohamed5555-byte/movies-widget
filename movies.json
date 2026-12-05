@@ -23,27 +23,6 @@
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
     },
     {
-      "id": 1153576,
-      "title": "Street Fighter",
-      "date": "2026-10-13",
-      "rating": 6.4,
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "tagline": "Ready. Set. Fight.",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Action • Fantasy",
-      "genres_list": [
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1153576.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1153576.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8"
-    },
-    {
       "id": 1368337,
       "title": "The Odyssey",
       "date": "2026-07-15",
@@ -64,6 +43,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+    },
+    {
+      "id": 1153576,
+      "title": "Street Fighter",
+      "date": "2026-10-13",
+      "rating": 6.4,
+      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "tagline": "Ready. Set. Fight.",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
+      "genres": "Action • Fantasy",
+      "genres_list": [
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1153576.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1153576.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8"
     },
     {
       "id": 1255833,
@@ -135,7 +135,7 @@
       "id": 1137888,
       "title": "The Man with the Bag",
       "date": "2026-12-02",
-      "rating": 6.1,
+      "rating": 6.3,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "tagline": "Naughty, meet nice.",
       "runtime": 114,
@@ -158,7 +158,7 @@
       "id": 1400940,
       "title": "Clayface",
       "date": "2026-10-19",
-      "rating": 7.5,
+      "rating": 7.6,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "tagline": "Look fear in the face.",
       "runtime": 109,
@@ -190,7 +190,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1170608.png",
@@ -199,27 +199,6 @@
     }
   ],
   "anticipated": [
-    {
-      "id": 1379537,
-      "title": "The Gallerist",
-      "date": "2026-12-04",
-      "rating": 0,
-      "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-      "tagline": "Lie, cheat and deal.",
-      "runtime": 94,
-      "runtime_text": "1h 34m",
-      "genres": "Comedy • Drama",
-      "genres_list": [
-        "Comedy",
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1379537.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA"
-    },
     {
       "id": 1584720,
       "title": "Recep Ivedik 8: On Tab",
@@ -262,28 +241,6 @@
       "trailer": "https://www.youtube.com/watch?v=OiPKYpJlRGM"
     },
     {
-      "id": 1519780,
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "date": "2026-12-04",
-      "rating": 0,
-      "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
-      "tagline": "Get ready for a holiday vacay the wimpy way.",
-      "runtime": 73,
-      "runtime_text": "1h 13m",
-      "genres": "Animation • Comedy • Family",
-      "genres_list": [
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1519780.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=O8JuMijNEAU"
-    },
-    {
       "id": 1176962,
       "title": "Rose",
       "date": "2026-04-17",
@@ -304,6 +261,47 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1176962.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
+    },
+    {
+      "id": 1154730,
+      "title": "La Gradiva",
+      "date": "2026-10-21",
+      "rating": 7.2,
+      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+      "tagline": null,
+      "runtime": 145,
+      "runtime_text": "2h 25m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
+    },
+    {
+      "id": 1408207,
+      "title": "Zero A.D.: The Birth of Christ",
+      "date": "2026-12-03",
+      "rating": 0,
+      "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "tagline": "The beginning was nearly the end.",
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Drama • Thriller",
+      "genres_list": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1408207.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=lRF1Etsd4wo"
     }
   ]
 }

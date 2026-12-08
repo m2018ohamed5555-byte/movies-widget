@@ -48,7 +48,7 @@
       "id": 1400940,
       "title": "Clayface",
       "date": "2026-10-19",
-      "rating": 7.6,
+      "rating": 7.7,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "tagline": "Look fear in the face.",
       "runtime": 109,
@@ -67,26 +67,27 @@
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.6,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Science Fiction • Action • Adventure",
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "rating": 6.5,
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "tagline": "Naughty, meet nice.",
+      "runtime": 114,
+      "runtime_text": "1h 54m",
+      "genres": "Family • Comedy • Action • Fantasy",
       "genres_list": [
-        "Science Fiction",
+        "Family",
+        "Comedy",
         "Action",
-        "Adventure"
+        "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1300968.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1137888.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
     }
   ],
   "trending": [
@@ -113,47 +114,48 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "date": "2026-12-02",
-      "rating": 6.5,
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "tagline": "Naughty, meet nice.",
-      "runtime": 114,
-      "runtime_text": "1h 54m",
-      "genres": "Family • Comedy • Action • Fantasy",
+      "id": 791523,
+      "title": "Wildwood",
+      "date": "2026-10-22",
+      "rating": 8.4,
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "tagline": "How far would you go for those you love?",
+      "runtime": 132,
+      "runtime_text": "2h 12m",
+      "genres": "Animation • Adventure • Fantasy",
       "genres_list": [
-        "Family",
-        "Comedy",
-        "Action",
+        "Animation",
+        "Adventure",
         "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
+      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
     },
     {
-      "id": 1255833,
-      "title": "Whalefall",
-      "date": "2026-10-14",
-      "rating": 7.2,
-      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "tagline": "Hold your breath.",
-      "runtime": 106,
-      "runtime_text": "1h 46m",
-      "genres": "Thriller",
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.6,
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
       "genres_list": [
-        "Thriller"
+        "Science Fiction",
+        "Action",
+        "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1255833.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=1dyCLoB0-nA"
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
     },
     {
       "id": 1170608,
@@ -177,25 +179,24 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
-      "id": 1379537,
-      "title": "The Gallerist",
-      "date": "2026-12-04",
-      "rating": 6.1,
-      "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-      "tagline": "Lie, cheat and deal.",
-      "runtime": 89,
-      "runtime_text": "1h 29m",
-      "genres": "Comedy • Drama",
+      "id": 1255833,
+      "title": "Whalefall",
+      "date": "2026-10-14",
+      "rating": 7.2,
+      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "tagline": "Hold your breath.",
+      "runtime": 106,
+      "runtime_text": "1h 46m",
+      "genres": "Thriller",
       "genres_list": [
-        "Comedy",
-        "Drama"
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1379537.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1255833.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA"
+      "trailer": "https://www.youtube.com/watch?v=1dyCLoB0-nA"
     }
   ],
   "anticipated": [
@@ -287,7 +288,7 @@
       "title": "The Debut",
       "date": "2026-12-10",
       "rating": 0,
-      "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "overview": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
       "tagline": "There's a method to the madness.",
       "runtime": 105,
       "runtime_text": "1h 45m",

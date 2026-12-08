@@ -1,6 +1,28 @@
 {
   "featured": [
     {
+      "id": 1368337,
+      "title": "The Odyssey",
+      "date": "2026-07-15",
+      "rating": 8,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "Defy the gods.",
+      "runtime": 173,
+      "runtime_text": "2h 53m",
+      "genres": "Adventure • Action • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+    },
+    {
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "date": "2026-12-16",
@@ -65,29 +87,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
-    },
-    {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "date": "2026-12-02",
-      "rating": 6.6,
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "tagline": "Naughty, meet nice.",
-      "runtime": 114,
-      "runtime_text": "1h 54m",
-      "genres": "Family • Comedy • Action • Fantasy",
-      "genres_list": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1137888.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
     }
   ],
   "trending": [
@@ -114,26 +113,27 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "rating": 6.5,
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "tagline": "Naughty, meet nice.",
+      "runtime": 114,
+      "runtime_text": "1h 54m",
+      "genres": "Family • Comedy • Action • Fantasy",
       "genres_list": [
-        "Adventure",
+        "Family",
+        "Comedy",
         "Action",
         "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
     },
     {
       "id": 1255833,
@@ -177,48 +177,28 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
-      "id": 1153576,
-      "title": "Street Fighter",
-      "date": "2026-10-13",
-      "rating": 6.5,
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "tagline": "Ready. Set. Fight.",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Action • Fantasy",
+      "id": 1379537,
+      "title": "The Gallerist",
+      "date": "2026-12-04",
+      "rating": 6.1,
+      "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "tagline": "Lie, cheat and deal.",
+      "runtime": 89,
+      "runtime_text": "1h 29m",
+      "genres": "Comedy • Drama",
       "genres_list": [
-        "Action",
-        "Fantasy"
+        "Comedy",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1153576.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1379537.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8"
+      "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA"
     }
   ],
   "anticipated": [
-    {
-      "id": 1584720,
-      "title": "Recep Ivedik 8: On Tab",
-      "date": "2026-12-11",
-      "rating": 0,
-      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
-      "tagline": null,
-      "runtime": 0,
-      "runtime_text": null,
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
-      "badge": null,
-      "trailer": null
-    },
     {
       "id": 1412795,
       "title": "The Spiral",
@@ -239,6 +219,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1412795.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=OiPKYpJlRGM"
+    },
+    {
+      "id": 1584720,
+      "title": "Recep Ivedik 8: On Tab",
+      "date": "2026-12-11",
+      "rating": 0,
+      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "tagline": null,
+      "runtime": 0,
+      "runtime_text": null,
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
+      "badge": null,
+      "trailer": null
     },
     {
       "id": 1176962,

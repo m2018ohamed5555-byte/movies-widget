@@ -136,30 +136,10 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
     },
     {
-      "id": 1255833,
-      "title": "Whalefall",
-      "date": "2026-10-14",
-      "rating": 7.2,
-      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "tagline": "Hold your breath.",
-      "runtime": 106,
-      "runtime_text": "1h 46m",
-      "genres": "Thriller",
-      "genres_list": [
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1255833.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=1dyCLoB0-nA"
-    },
-    {
       "id": 791523,
       "title": "Wildwood",
       "date": "2026-10-22",
-      "rating": 8.4,
+      "rating": 8.3,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "tagline": "How far would you go for those you love?",
       "runtime": 132,
@@ -197,6 +177,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1170608.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
+    },
+    {
+      "id": 1437511,
+      "title": "How to Rob a Bank",
+      "date": "2026-11-10",
+      "rating": 6.4,
+      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "tagline": "Who's robbing who?",
+      "runtime": 122,
+      "runtime_text": "2h 2m",
+      "genres": "Action • Crime • Thriller",
+      "genres_list": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437511.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=MVvWKh336m4"
     }
   ],
   "anticipated": [
@@ -286,25 +288,25 @@
       "trailer": "https://www.youtube.com/watch?v=lF9n06SMDPU"
     },
     {
-      "id": 1515392,
-      "title": "Bad Day",
-      "date": "2026-12-11",
+      "id": 1532610,
+      "title": "INK",
+      "date": "2026-12-10",
       "rating": 0,
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "tagline": null,
-      "runtime": 100,
-      "runtime_text": "1h 40m",
-      "genres": "Comedy • Action",
+      "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+      "tagline": "They broke the news.",
+      "runtime": 116,
+      "runtime_text": "1h 56m",
+      "genres": "Drama • History",
       "genres_list": [
-        "Comedy",
-        "Action"
+        "Drama",
+        "History"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1532610.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
+      "trailer": "https://www.youtube.com/watch?v=-IK_cCkRqfU"
     }
   ]
 }

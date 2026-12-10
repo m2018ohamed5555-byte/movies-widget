@@ -45,28 +45,6 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 969681,
-      "title": "Spider-Man: Brand New Day",
-      "date": "2026-07-29",
-      "rating": 8.4,
-      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "tagline": "A brand new day starts now.",
-      "runtime": 145,
-      "runtime_text": "2h 25m",
-      "genres": "Science Fiction • Action • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/969681.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/969681.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
-    },
-    {
       "id": 1400940,
       "title": "Clayface",
       "date": "2026-10-19",
@@ -87,6 +65,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
+    },
+    {
+      "id": 969681,
+      "title": "Spider-Man: Brand New Day",
+      "date": "2026-07-29",
+      "rating": 8.4,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "tagline": "A brand new day starts now.",
+      "runtime": 145,
+      "runtime_text": "2h 25m",
+      "genres": "Science Fiction • Action • Adventure",
+      "genres_list": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/969681.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/969681.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     }
   ],
   "trending": [
@@ -94,7 +94,7 @@
       "id": 1137888,
       "title": "The Man with the Bag",
       "date": "2026-12-02",
-      "rating": 6.4,
+      "rating": 6.5,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "tagline": "Naughty, meet nice.",
       "runtime": 114,
@@ -112,28 +112,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
-    },
-    {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.6,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Science Fiction • Action • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
     },
     {
       "id": 791523,
@@ -185,8 +163,8 @@
       "rating": 6.4,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "tagline": "Who's robbing who?",
-      "runtime": 122,
-      "runtime_text": "2h 2m",
+      "runtime": 126,
+      "runtime_text": "2h 6m",
       "genres": "Action • Crime • Thriller",
       "genres_list": [
         "Action",
@@ -199,9 +177,73 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437511.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=MVvWKh336m4"
+    },
+    {
+      "id": 1255833,
+      "title": "Whalefall",
+      "date": "2026-10-14",
+      "rating": 7.2,
+      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+      "tagline": "Hold your breath.",
+      "runtime": 106,
+      "runtime_text": "1h 46m",
+      "genres": "Thriller",
+      "genres_list": [
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1255833.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=1dyCLoB0-nA"
     }
   ],
   "anticipated": [
+    {
+      "id": 1625106,
+      "title": "Permafrost",
+      "date": "2026-12-10",
+      "rating": 0,
+      "overview": "Follows Marcus Tell and Ann Wilding, the Swedish police's most unlikely duo, forced to unite when their seemingly vastly different investigations lead to the same dramatic conclusion: an attack during Stockholm's Nobel Week.",
+      "tagline": null,
+      "runtime": 105,
+      "runtime_text": "1h 45m",
+      "genres": "Drama • Comedy • Action",
+      "genres_list": [
+        "Drama",
+        "Comedy",
+        "Action"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1625106.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=G18Dztgn81c"
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "tagline": "Two worlds collide. One final game.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Adventure • Comedy • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE"
+    },
     {
       "id": 1584720,
       "title": "Recep Ivedik 8: On Tab",
@@ -264,49 +306,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
-    },
-    {
-      "id": 1391239,
-      "title": "The Debut",
-      "date": "2026-12-10",
-      "rating": 0,
-      "overview": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-      "tagline": "There's a method to the madness.",
-      "runtime": 105,
-      "runtime_text": "1h 45m",
-      "genres": "Music • Comedy • Drama",
-      "genres_list": [
-        "Music",
-        "Comedy",
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1391239.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=lF9n06SMDPU"
-    },
-    {
-      "id": 1532610,
-      "title": "INK",
-      "date": "2026-12-10",
-      "rating": 0,
-      "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
-      "tagline": "They broke the news.",
-      "runtime": 116,
-      "runtime_text": "1h 56m",
-      "genres": "Drama • History",
-      "genres_list": [
-        "Drama",
-        "History"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1532610.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=-IK_cCkRqfU"
     }
   ]
 }

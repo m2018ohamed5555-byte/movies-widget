@@ -3,7 +3,7 @@
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "rating": 0,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
@@ -136,27 +136,6 @@
       "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
     },
     {
-      "id": 1170608,
-      "title": "Dune: Part Three",
-      "date": "2026-12-15",
-      "rating": 0,
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "tagline": "The epic conclusion.",
-      "runtime": 151,
-      "runtime_text": "2h 31m",
-      "genres": "Science Fiction • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1170608.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
-    },
-    {
       "id": 1437511,
       "title": "How to Rob a Bank",
       "date": "2026-11-10",
@@ -179,49 +158,50 @@
       "trailer": "https://www.youtube.com/watch?v=MVvWKh336m4"
     },
     {
-      "id": 1255833,
-      "title": "Whalefall",
-      "date": "2026-10-14",
-      "rating": 7.2,
-      "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "tagline": "Hold your breath.",
-      "runtime": 106,
-      "runtime_text": "1h 46m",
-      "genres": "Thriller",
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "date": "2026-12-15",
+      "rating": 0,
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "tagline": "The epic conclusion.",
+      "runtime": 151,
+      "runtime_text": "2h 31m",
+      "genres": "Science Fiction • Adventure",
       "genres_list": [
-        "Thriller"
+        "Science Fiction",
+        "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1255833.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1170608.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=1dyCLoB0-nA"
+      "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
+    },
+    {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.6,
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
+      "genres_list": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
     }
   ],
   "anticipated": [
-    {
-      "id": 1625106,
-      "title": "Permafrost",
-      "date": "2026-12-10",
-      "rating": 0,
-      "overview": "Follows Marcus Tell and Ann Wilding, the Swedish police's most unlikely duo, forced to unite when their seemingly vastly different investigations lead to the same dramatic conclusion: an attack during Stockholm's Nobel Week.",
-      "tagline": null,
-      "runtime": 105,
-      "runtime_text": "1h 45m",
-      "genres": "Drama • Comedy • Action",
-      "genres_list": [
-        "Drama",
-        "Comedy",
-        "Action"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1625106.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=G18Dztgn81c"
-    },
     {
       "id": 1260649,
       "title": "Jumanji: Open World",
@@ -265,26 +245,6 @@
       "trailer": null
     },
     {
-      "id": 1154730,
-      "title": "La Gradiva",
-      "date": "2026-10-21",
-      "rating": 7.2,
-      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-      "tagline": null,
-      "runtime": 145,
-      "runtime_text": "2h 25m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
-    },
-    {
       "id": 1300926,
       "title": "The Angry Birds Movie 3",
       "date": "2026-12-23",
@@ -306,6 +266,48 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+    },
+    {
+      "id": 1154730,
+      "title": "La Gradiva",
+      "date": "2026-10-21",
+      "rating": 7.2,
+      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+      "tagline": null,
+      "runtime": 145,
+      "runtime_text": "2h 25m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
+    },
+    {
+      "id": 1437981,
+      "title": "Coward",
+      "date": "2026-10-21",
+      "rating": 7.6,
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "tagline": null,
+      "runtime": 127,
+      "runtime_text": "2h 7m",
+      "genres": "Drama • Romance • War",
+      "genres_list": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     }
   ]
 }

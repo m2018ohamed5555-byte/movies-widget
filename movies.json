@@ -91,29 +91,6 @@
   ],
   "trending": [
     {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "date": "2026-12-02",
-      "rating": 6.5,
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "tagline": "Naughty, meet nice.",
-      "runtime": 114,
-      "runtime_text": "1h 54m",
-      "genres": "Family • Comedy • Action • Fantasy",
-      "genres_list": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
-    },
-    {
       "id": 791523,
       "title": "Wildwood",
       "date": "2026-10-22",
@@ -161,7 +138,7 @@
       "id": 1170608,
       "title": "Dune: Part Three",
       "date": "2026-12-15",
-      "rating": 0,
+      "rating": 5.1,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "tagline": "The epic conclusion.",
       "runtime": 151,
@@ -171,7 +148,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1170608.png",
@@ -179,29 +156,72 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.6,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Science Fiction • Action • Adventure",
+      "id": 1515392,
+      "title": "Bad Day",
+      "date": "2026-12-11",
+      "rating": 6.8,
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "tagline": null,
+      "runtime": 103,
+      "runtime_text": "1h 43m",
+      "genres": "Comedy",
       "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
+    },
+    {
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "date": "2026-12-02",
+      "rating": 6.5,
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "tagline": "Naughty, meet nice.",
+      "runtime": 114,
+      "runtime_text": "1h 54m",
+      "genres": "Family • Comedy • Action • Fantasy",
+      "genres_list": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
     }
   ],
   "anticipated": [
+    {
+      "id": 1389765,
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "date": "2026-12-14",
+      "rating": 0,
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "tagline": null,
+      "runtime": 76,
+      "runtime_text": "1h 16m",
+      "genres": "Animation • Action • Adventure",
+      "genres_list": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1389765.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=zG8TU7GTaoo"
+    },
     {
       "id": 1260649,
       "title": "Jumanji: Open World",
@@ -223,49 +243,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE"
-    },
-    {
-      "id": 1584720,
-      "title": "Recep Ivedik 8: On Tab",
-      "date": "2026-12-11",
-      "rating": 0,
-      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
-      "tagline": null,
-      "runtime": 0,
-      "runtime_text": null,
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1584720.png",
-      "badge": null,
-      "trailer": null
-    },
-    {
-      "id": 1300926,
-      "title": "The Angry Birds Movie 3",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "tagline": "One big angry family.",
-      "runtime": 96,
-      "runtime_text": "1h 36m",
-      "genres": "Adventure • Animation • Comedy • Family",
-      "genres_list": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
     },
     {
       "id": 1154730,
@@ -291,7 +268,7 @@
       "id": 1437981,
       "title": "Coward",
       "date": "2026-10-21",
-      "rating": 7.6,
+      "rating": 7.5,
       "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
       "tagline": null,
       "runtime": 127,
@@ -308,6 +285,29 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
+    },
+    {
+      "id": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "tagline": "One big angry family.",
+      "runtime": 96,
+      "runtime_text": "1h 36m",
+      "genres": "Adventure • Animation • Comedy • Family",
+      "genres_list": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
     }
   ]
 }

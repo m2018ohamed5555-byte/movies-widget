@@ -4,7 +4,7 @@
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "date": "2026-12-15",
-      "rating": 0,
+      "rating": 7.7,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
       "runtime": 152,
@@ -116,7 +116,7 @@
       "id": 1437511,
       "title": "How to Rob a Bank",
       "date": "2026-11-10",
-      "rating": 6.4,
+      "rating": 6.5,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "tagline": "Who's robbing who?",
       "runtime": 126,
@@ -156,26 +156,6 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
-      "id": 1515392,
-      "title": "Bad Day",
-      "date": "2026-12-11",
-      "rating": 6.8,
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "tagline": null,
-      "runtime": 103,
-      "runtime_text": "1h 43m",
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
-    },
-    {
       "id": 1137888,
       "title": "The Man with the Bag",
       "date": "2026-12-02",
@@ -197,6 +177,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
+    },
+    {
+      "id": 1515392,
+      "title": "Bad Day",
+      "date": "2026-12-11",
+      "rating": 6.4,
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "tagline": null,
+      "runtime": 103,
+      "runtime_text": "1h 43m",
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
     }
   ],
   "anticipated": [
@@ -215,7 +215,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1389765.png",
@@ -245,6 +245,26 @@
       "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE"
     },
     {
+      "id": 1421903,
+      "title": "Werwulf",
+      "date": "2026-12-24",
+      "rating": 0,
+      "overview": "A harrowing tale of devotion, damnation and the devil within.",
+      "tagline": "Every nightmare has a beginning.",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
+      "genres": "Horror",
+      "genres_list": [
+        "Horror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
+    },
+    {
       "id": 1154730,
       "title": "La Gradiva",
       "date": "2026-10-21",
@@ -265,49 +285,24 @@
       "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
     },
     {
-      "id": 1437981,
-      "title": "Coward",
-      "date": "2026-10-21",
-      "rating": 7.5,
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "tagline": null,
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Drama • Romance • War",
-      "genres_list": [
-        "Drama",
-        "Romance",
-        "War"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
-    },
-    {
-      "id": 1300926,
-      "title": "The Angry Birds Movie 3",
-      "date": "2026-12-23",
+      "id": 1841136,
+      "title": "the eternal sunshine tour",
+      "date": "2026-12-12",
       "rating": 0,
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "tagline": "One big angry family.",
-      "runtime": 96,
-      "runtime_text": "1h 36m",
-      "genres": "Adventure • Animation • Comedy • Family",
+      "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+      "tagline": "eternal summer.",
+      "runtime": 102,
+      "runtime_text": "1h 42m",
+      "genres": "Music",
       "genres_list": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family"
+        "Music"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1841136.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+      "trailer": "https://www.youtube.com/watch?v=IUJJ1FEQFE8"
     }
   ]
 }

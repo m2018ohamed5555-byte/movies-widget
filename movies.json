@@ -4,7 +4,7 @@
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "date": "2026-12-16",
-      "rating": 7.3,
+      "rating": 7.1,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
       "runtime": 152,
@@ -15,9 +15,9 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
-      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1003596.png",
+      "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
@@ -65,26 +65,26 @@
       "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
     },
     {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
+      "id": 1623160,
+      "title": "Proxies",
+      "date": "2026-12-11",
+      "rating": 7.9,
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "tagline": null,
+      "runtime": 126,
+      "runtime_text": "2h 6m",
+      "genres": "Mystery • Thriller • Crime",
       "genres_list": [
-        "Adventure",
-        "Action",
-        "Fantasy"
+        "Mystery",
+        "Thriller",
+        "Crime"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1623160.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     }
   ],
   "trending": [
@@ -92,7 +92,7 @@
       "id": 1170608,
       "title": "Dune: Part Three",
       "date": "2026-12-15",
-      "rating": 6.5,
+      "rating": 6.8,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "tagline": "The epic conclusion.",
       "runtime": 151,
@@ -132,26 +132,25 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1623160,
-      "title": "Proxies",
-      "date": "2026-12-11",
-      "rating": 8,
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "tagline": null,
-      "runtime": 126,
-      "runtime_text": "2h 6m",
-      "genres": "Mystery • Thriller • Crime",
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8.3,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 129,
+      "runtime_text": "2h 9m",
+      "genres": "Drama • History",
       "genres_list": [
-        "Mystery",
-        "Thriller",
-        "Crime"
+        "Drama",
+        "History"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     },
     {
       "id": 791523,
@@ -176,30 +175,95 @@
       "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
     },
     {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "date": "2026-12-02",
-      "rating": 6.6,
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "tagline": "Naughty, meet nice.",
-      "runtime": 114,
-      "runtime_text": "1h 54m",
-      "genres": "Family • Comedy • Action • Fantasy",
+      "id": 1381273,
+      "title": "Paper Tiger",
+      "date": "2026-11-13",
+      "rating": 7,
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "tagline": "All debts are paid in blood.",
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Crime • Drama • Thriller",
       "genres_list": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1137888.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1381273.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ"
+      "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
     }
   ],
   "anticipated": [
+    {
+      "id": 1559982,
+      "title": "Give Me Some Sugah",
+      "date": "2026-12-16",
+      "rating": 0,
+      "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "tagline": "Based on the inspiring true story.",
+      "runtime": 0,
+      "runtime_text": null,
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1559982.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=tLdpJLVaVRQ"
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "tagline": "Two worlds collide. One final game.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Adventure • Comedy • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE"
+    },
+    {
+      "id": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "tagline": "One big angry family.",
+      "runtime": 96,
+      "runtime_text": "1h 36m",
+      "genres": "Adventure • Animation • Comedy • Family • Science Fiction",
+      "genres_list": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+    },
     {
       "id": 1421903,
       "title": "Werwulf",
@@ -221,29 +285,6 @@
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     },
     {
-      "id": 1300926,
-      "title": "The Angry Birds Movie 3",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "tagline": "One big angry family.",
-      "runtime": 96,
-      "runtime_text": "1h 36m",
-      "genres": "Adventure • Animation • Comedy • Family",
-      "genres_list": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
-    },
-    {
       "id": 1591675,
       "title": "Look Back",
       "date": "2026-09-11",
@@ -262,48 +303,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
-    },
-    {
-      "id": 1154730,
-      "title": "La Gradiva",
-      "date": "2026-10-21",
-      "rating": 7.2,
-      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-      "tagline": null,
-      "runtime": 145,
-      "runtime_text": "2h 25m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
-    },
-    {
-      "id": 1437981,
-      "title": "Coward",
-      "date": "2026-10-21",
-      "rating": 7.5,
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "tagline": null,
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Drama • Romance • War",
-      "genres_list": [
-        "Drama",
-        "Romance",
-        "War"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     }
   ]
 }

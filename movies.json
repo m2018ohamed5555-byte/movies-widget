@@ -4,7 +4,7 @@
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "date": "2026-12-16",
-      "rating": 6.7,
+      "rating": 6.8,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
       "runtime": 152,
@@ -45,48 +45,47 @@
       "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     },
     {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8.2,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 128,
+      "runtime_text": "2h 8m",
+      "genres": "Drama • History",
       "genres_list": [
-        "Adventure",
-        "Action",
-        "Fantasy"
+        "Drama",
+        "History"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
-      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1368337.png",
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1286656.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     },
     {
-      "id": 1400940,
-      "title": "Clayface",
-      "date": "2026-10-19",
-      "rating": 7.7,
-      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "tagline": "Look fear in the face.",
-      "runtime": 109,
-      "runtime_text": "1h 49m",
-      "genres": "Horror • Thriller • Science Fiction",
+      "id": 791523,
+      "title": "Wildwood",
+      "date": "2026-10-22",
+      "rating": 8.3,
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "tagline": "How far would you go for those you love?",
+      "runtime": 132,
+      "runtime_text": "2h 12m",
+      "genres": "Animation • Fantasy • Adventure",
       "genres_list": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
+        "Animation",
+        "Fantasy",
+        "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1400940.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/791523.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
+      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
     }
   ],
   "trending": [
@@ -154,31 +153,32 @@
       "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8.2,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
+      "id": 1400940,
+      "title": "Clayface",
+      "date": "2026-10-19",
+      "rating": 7.7,
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "tagline": "Look fear in the face.",
+      "runtime": 109,
+      "runtime_text": "1h 49m",
+      "genres": "Horror • Thriller • Science Fiction",
       "genres_list": [
-        "Drama",
-        "History"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
+      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     },
     {
       "id": 1381273,
       "title": "Paper Tiger",
       "date": "2026-11-13",
-      "rating": 7,
+      "rating": 7.1,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "tagline": "All debts are paid in blood.",
       "runtime": 115,
@@ -221,28 +221,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
-    },
-    {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "tagline": "Two worlds collide. One final game.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Adventure • Comedy • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
     },
     {
       "id": 1421903,
@@ -303,6 +281,28 @@
       "logo": null,
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "tagline": "Two worlds collide. One final game.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Adventure • Comedy • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
     }
   ]
 }

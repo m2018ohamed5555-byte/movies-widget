@@ -45,26 +45,6 @@
       "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     },
     {
-      "id": 1515392,
-      "title": "Bad Day",
-      "date": "2026-12-11",
-      "rating": 6.1,
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "tagline": null,
-      "runtime": 103,
-      "runtime_text": "1h 43m",
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1515392.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
-    },
-    {
       "id": 1286656,
       "title": "I Play Rocky",
       "date": "2026-11-06",
@@ -84,6 +64,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
+    },
+    {
+      "id": 1368337,
+      "title": "The Odyssey",
+      "date": "2026-07-15",
+      "rating": 8,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "Defy the gods.",
+      "runtime": 173,
+      "runtime_text": "2h 53m",
+      "genres": "Adventure • Action • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
+      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1368337.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     }
   ],
   "trending": [
@@ -131,26 +133,49 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
+      "id": 940009,
+      "title": "Ray Gunn",
+      "date": "2026-12-02",
       "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "tagline": "Detectives for hire. Seriously, please hire them.",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
+      "genres": "Animation • Science Fiction • Crime • Mystery",
       "genres_list": [
-        "Adventure",
-        "Action",
-        "Fantasy"
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+      "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
+    },
+    {
+      "id": 1400940,
+      "title": "Clayface",
+      "date": "2026-10-19",
+      "rating": 7.7,
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "tagline": "Look fear in the face.",
+      "runtime": 109,
+      "runtime_text": "1h 49m",
+      "genres": "Horror • Thriller • Science Fiction",
+      "genres_list": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     },
     {
       "id": 1870711,
@@ -169,56 +194,9 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1870711.png",
       "badge": null,
       "trailer": null
-    },
-    {
-      "id": 940009,
-      "title": "Ray Gunn",
-      "date": "2026-12-02",
-      "rating": 0,
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "tagline": "Detectives for hire. Seriously, please hire them.",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Animation • Science Fiction • Crime • Mystery",
-      "genres_list": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
     }
   ],
   "anticipated": [
-    {
-      "id": 1300926,
-      "title": "The Angry Birds Movie 3",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "tagline": "One big angry family.",
-      "runtime": 96,
-      "runtime_text": "1h 36m",
-      "genres": "Adventure • Animation • Comedy • Family • Science Fiction",
-      "genres_list": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Science Fiction"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
-    },
     {
       "id": 1421903,
       "title": "Werwulf",
@@ -274,7 +252,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
@@ -300,6 +278,26 @@
       "logo": null,
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
+    },
+    {
+      "id": 1619544,
+      "title": "Crappy Birthday to You",
+      "date": "2026-12-18",
+      "rating": 0,
+      "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+      "tagline": null,
+      "runtime": 86,
+      "runtime_text": "1h 26m",
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": null
     }
   ]
 }

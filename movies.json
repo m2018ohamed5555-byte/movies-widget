@@ -200,6 +200,48 @@
   ],
   "anticipated": [
     {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "tagline": "Two worlds collide. One final game.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Adventure • Comedy • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
+    },
+    {
+      "id": 1591675,
+      "title": "Look Back",
+      "date": "2026-09-11",
+      "rating": 8.5,
+      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "tagline": "Keep your eyes on my back and you'll grow too.",
+      "runtime": 100,
+      "runtime_text": "1h 40m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
+    },
+    {
       "id": 1421903,
       "title": "Werwulf",
       "date": "2026-12-24",
@@ -221,46 +263,26 @@
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     },
     {
-      "id": 1591675,
-      "title": "Look Back",
-      "date": "2026-09-11",
-      "rating": 8.4,
-      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-      "tagline": "Keep your eyes on my back and you'll grow too.",
-      "runtime": 100,
-      "runtime_text": "1h 40m",
-      "genres": "Drama",
+      "id": 1437981,
+      "title": "Coward",
+      "date": "2026-10-21",
+      "rating": 7.5,
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "tagline": null,
+      "runtime": 127,
+      "runtime_text": "2h 7m",
+      "genres": "Drama • Romance • War",
       "genres_list": [
-        "Drama"
+        "Drama",
+        "Romance",
+        "War"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
-    },
-    {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "tagline": "Two worlds collide. One final game.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Adventure • Comedy • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
+      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     },
     {
       "id": 1300926,
@@ -285,28 +307,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
-    },
-    {
-      "id": 1437981,
-      "title": "Coward",
-      "date": "2026-10-21",
-      "rating": 7.5,
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "tagline": null,
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Drama • Romance • War",
-      "genres_list": [
-        "Drama",
-        "Romance",
-        "War"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     }
   ]
 }

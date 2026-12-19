@@ -3,8 +3,8 @@
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
-      "date": "2026-12-16",
-      "rating": 6.8,
+      "date": "2026-12-15",
+      "rating": 6.7,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
       "runtime": 152,
@@ -66,26 +66,26 @@
       "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     },
     {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
+      "id": 1400940,
+      "title": "Clayface",
+      "date": "2026-10-19",
+      "rating": 7.7,
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "tagline": "Look fear in the face.",
+      "runtime": 109,
+      "runtime_text": "1h 49m",
+      "genres": "Horror • Thriller • Science Fiction",
       "genres_list": [
-        "Adventure",
-        "Action",
-        "Fantasy"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
-      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1368337.png",
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1400940.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     }
   ],
   "trending": [
@@ -93,7 +93,7 @@
       "id": 1170608,
       "title": "Dune: Part Three",
       "date": "2026-12-15",
-      "rating": 7.2,
+      "rating": 7.3,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "tagline": "The epic conclusion.",
       "runtime": 151,
@@ -136,7 +136,7 @@
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
-      "rating": 8,
+      "rating": 7.7,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "tagline": "Detectives for hire. Seriously, please hire them.",
       "runtime": 120,
@@ -156,47 +156,75 @@
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
     },
     {
-      "id": 1400940,
-      "title": "Clayface",
-      "date": "2026-10-19",
-      "rating": 7.7,
-      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "tagline": "Look fear in the face.",
-      "runtime": 109,
-      "runtime_text": "1h 49m",
-      "genres": "Horror • Thriller • Science Fiction",
+      "id": 1381273,
+      "title": "Paper Tiger",
+      "date": "2026-11-13",
+      "rating": 7,
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "tagline": "All debts are paid in blood.",
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Crime • Drama • Thriller",
       "genres_list": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1381273.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
+      "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
     },
     {
-      "id": 1870711,
-      "title": "Avengers: Doomsday World Premiere",
-      "date": "2026-12-14",
-      "rating": 0,
-      "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
-      "tagline": null,
-      "runtime": 82,
-      "runtime_text": "1h 22m",
-      "genres": "",
-      "genres_list": [],
-      "poster": "https://image.tmdb.org/t/p/w342/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+      "id": 1368337,
+      "title": "The Odyssey",
+      "date": "2026-07-15",
+      "rating": 8,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "Defy the gods.",
+      "runtime": 173,
+      "runtime_text": "2h 53m",
+      "genres": "Adventure • Action • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1870711.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
       "badge": null,
-      "trailer": null
+      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     }
   ],
   "anticipated": [
+    {
+      "id": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "tagline": "One big angry family.",
+      "runtime": 96,
+      "runtime_text": "1h 36m",
+      "genres": "Adventure • Animation • Comedy • Family • Science Fiction",
+      "genres_list": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+    },
     {
       "id": 1421903,
       "title": "Werwulf",
@@ -206,9 +234,10 @@
       "tagline": "Every nightmare has a beginning.",
       "runtime": 121,
       "runtime_text": "2h 1m",
-      "genres": "Horror",
+      "genres": "Horror • Fantasy",
       "genres_list": [
-        "Horror"
+        "Horror",
+        "Fantasy"
       ],
       "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": null,
@@ -216,26 +245,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
-    },
-    {
-      "id": 1591675,
-      "title": "Look Back",
-      "date": "2026-09-11",
-      "rating": 8.4,
-      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-      "tagline": "Keep your eyes on my back and you'll grow too.",
-      "runtime": 100,
-      "runtime_text": "1h 40m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
       "id": 1260649,
@@ -260,44 +269,46 @@
       "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
     },
     {
-      "id": 1154730,
-      "title": "La Gradiva",
-      "date": "2026-10-21",
-      "rating": 7.2,
-      "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-      "tagline": null,
-      "runtime": 145,
-      "runtime_text": "2h 25m",
+      "id": 1591675,
+      "title": "Look Back",
+      "date": "2026-09-11",
+      "rating": 8.4,
+      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "tagline": "Keep your eyes on my back and you'll grow too.",
+      "runtime": 100,
+      "runtime_text": "1h 40m",
       "genres": "Drama",
       "genres_list": [
         "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=5yY6V9MbEoE"
+      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
-      "id": 1619544,
-      "title": "Crappy Birthday to You",
-      "date": "2026-12-18",
-      "rating": 0,
-      "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+      "id": 1437981,
+      "title": "Coward",
+      "date": "2026-10-21",
+      "rating": 7.5,
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
       "tagline": null,
-      "runtime": 86,
-      "runtime_text": "1h 26m",
-      "genres": "Comedy",
+      "runtime": 127,
+      "runtime_text": "2h 7m",
+      "genres": "Drama • Romance • War",
       "genres_list": [
-        "Comedy"
+        "Drama",
+        "Romance",
+        "War"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
       "badge": null,
-      "trailer": null
+      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     }
   ]
 }

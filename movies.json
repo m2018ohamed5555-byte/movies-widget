@@ -45,27 +45,6 @@
       "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8.1,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
-      "genres_list": [
-        "Drama",
-        "History"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1286656.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
-    },
-    {
       "id": 1368337,
       "title": "The Odyssey",
       "date": "2026-07-15",
@@ -86,6 +65,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+    },
+    {
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8.1,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 128,
+      "runtime_text": "2h 8m",
+      "genres": "Drama • History",
+      "genres_list": [
+        "Drama",
+        "History"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1286656.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     }
   ],
   "trending": [
@@ -156,7 +156,7 @@
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
-      "rating": 7.9,
+      "rating": 8,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "tagline": "Detectives for hire. Seriously, please hire them.",
       "runtime": 120,
@@ -176,71 +176,29 @@
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
     },
     {
-      "id": 1381273,
-      "title": "Paper Tiger",
-      "date": "2026-11-13",
-      "rating": 7,
-      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "tagline": "All debts are paid in blood.",
-      "runtime": 115,
-      "runtime_text": "1h 55m",
-      "genres": "Crime • Drama • Thriller",
+      "id": 1400940,
+      "title": "Clayface",
+      "date": "2026-10-19",
+      "rating": 7.7,
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "tagline": "Look fear in the face.",
+      "runtime": 109,
+      "runtime_text": "1h 49m",
+      "genres": "Horror • Thriller • Science Fiction",
       "genres_list": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1381273.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
+      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     }
   ],
   "anticipated": [
-    {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "tagline": "Two worlds collide. One final game.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Adventure • Comedy • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
-    },
-    {
-      "id": 1591675,
-      "title": "Look Back",
-      "date": "2026-09-11",
-      "rating": 8.5,
-      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-      "tagline": "Keep your eyes on my back and you'll grow too.",
-      "runtime": 100,
-      "runtime_text": "1h 40m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
-    },
     {
       "id": 1421903,
       "title": "Werwulf",
@@ -263,26 +221,24 @@
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     },
     {
-      "id": 1437981,
-      "title": "Coward",
-      "date": "2026-10-21",
-      "rating": 7.5,
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "tagline": null,
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Drama • Romance • War",
+      "id": 1591675,
+      "title": "Look Back",
+      "date": "2026-09-11",
+      "rating": 8.5,
+      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "tagline": "Keep your eyes on my back and you'll grow too.",
+      "runtime": 100,
+      "runtime_text": "1h 40m",
+      "genres": "Drama",
       "genres_list": [
-        "Drama",
-        "Romance",
-        "War"
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
+      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
       "id": 1300926,
@@ -307,6 +263,50 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "tagline": "Two worlds collide. One final game.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Adventure • Comedy • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
+    },
+    {
+      "id": 1437981,
+      "title": "Coward",
+      "date": "2026-10-21",
+      "rating": 7.5,
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "tagline": null,
+      "runtime": 127,
+      "runtime_text": "2h 7m",
+      "genres": "Drama • Romance • War",
+      "genres_list": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     }
   ]
 }

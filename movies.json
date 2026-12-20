@@ -23,6 +23,28 @@
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
     },
     {
+      "id": 1368337,
+      "title": "The Odyssey",
+      "date": "2026-07-15",
+      "rating": 8,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "Defy the gods.",
+      "runtime": 173,
+      "runtime_text": "2h 53m",
+      "genres": "Adventure • Action • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+    },
+    {
       "id": 1623160,
       "title": "Proxies",
       "date": "2026-12-11",
@@ -43,28 +65,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
-    },
-    {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
-      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1368337.png",
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
       "id": 1286656,
@@ -159,7 +159,7 @@
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
-      "rating": 7.3,
+      "rating": 7.1,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "tagline": "The cat's out of the bag.",
       "runtime": 108,
@@ -180,26 +180,24 @@
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     },
     {
-      "id": 1381273,
-      "title": "Paper Tiger",
-      "date": "2026-11-13",
-      "rating": 7,
-      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "tagline": "All debts are paid in blood.",
-      "runtime": 115,
-      "runtime_text": "1h 55m",
-      "genres": "Crime • Drama • Thriller",
+      "id": 1515392,
+      "title": "Bad Day",
+      "date": "2026-12-11",
+      "rating": 6.2,
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "tagline": null,
+      "runtime": 103,
+      "runtime_text": "1h 43m",
+      "genres": "Comedy",
       "genres_list": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1381273.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
     }
   ],
   "anticipated": [
@@ -226,48 +224,6 @@
       "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
     },
     {
-      "id": 1591675,
-      "title": "Look Back",
-      "date": "2026-09-11",
-      "rating": 8.5,
-      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-      "tagline": "Keep your eyes on my back and you'll grow too.",
-      "runtime": 100,
-      "runtime_text": "1h 40m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
-    },
-    {
-      "id": 1437981,
-      "title": "Coward",
-      "date": "2026-10-21",
-      "rating": 7.5,
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "tagline": null,
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Drama • Romance • War",
-      "genres_list": [
-        "Drama",
-        "Romance",
-        "War"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
-    },
-    {
       "id": 1421903,
       "title": "Werwulf",
       "date": "2026-12-24",
@@ -287,6 +243,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
+    },
+    {
+      "id": 1591675,
+      "title": "Look Back",
+      "date": "2026-09-11",
+      "rating": 8.5,
+      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "tagline": "Keep your eyes on my back and you'll grow too.",
+      "runtime": 100,
+      "runtime_text": "1h 40m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
       "id": 1300926,
@@ -311,6 +287,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+    },
+    {
+      "id": 1437981,
+      "title": "Coward",
+      "date": "2026-10-21",
+      "rating": 7.5,
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "tagline": null,
+      "runtime": 127,
+      "runtime_text": "2h 7m",
+      "genres": "Drama • Romance • War",
+      "genres_list": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     }
   ]
 }

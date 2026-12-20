@@ -98,10 +98,10 @@
       "tagline": "The epic conclusion.",
       "runtime": 151,
       "runtime_text": "2h 31m",
-      "genres": "Science Fiction • Adventure",
+      "genres": "Science Fiction • Drama",
       "genres_list": [
         "Science Fiction",
-        "Adventure"
+        "Drama"
       ],
       "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop": null,
@@ -133,6 +133,26 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
+      "id": 1515392,
+      "title": "Bad Day",
+      "date": "2026-12-11",
+      "rating": 6.2,
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "tagline": null,
+      "runtime": 103,
+      "runtime_text": "1h 43m",
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
+    },
+    {
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
@@ -156,48 +176,26 @@
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
     },
     {
-      "id": 1117898,
-      "title": "The Cat in the Hat",
-      "date": "2026-10-31",
+      "id": 1381273,
+      "title": "Paper Tiger",
+      "date": "2026-11-13",
       "rating": 7.1,
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "tagline": "The cat's out of the bag.",
-      "runtime": 108,
-      "runtime_text": "1h 48m",
-      "genres": "Animation • Fantasy • Adventure • Family • Comedy",
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "tagline": "All debts are paid in blood.",
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Crime • Drama • Thriller",
       "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1117898.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1381273.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
-    },
-    {
-      "id": 1515392,
-      "title": "Bad Day",
-      "date": "2026-12-11",
-      "rating": 6.2,
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "tagline": null,
-      "runtime": 103,
-      "runtime_text": "1h 43m",
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
+      "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
     }
   ],
   "anticipated": [
@@ -265,6 +263,28 @@
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
+      "id": 1437981,
+      "title": "Coward",
+      "date": "2026-10-21",
+      "rating": 7.5,
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "tagline": null,
+      "runtime": 127,
+      "runtime_text": "2h 7m",
+      "genres": "Drama • Romance • War",
+      "genres_list": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
+    },
+    {
       "id": 1300926,
       "title": "The Angry Birds Movie 3",
       "date": "2026-12-23",
@@ -287,28 +307,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
-    },
-    {
-      "id": 1437981,
-      "title": "Coward",
-      "date": "2026-10-21",
-      "rating": 7.5,
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "tagline": null,
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Drama • Romance • War",
-      "genres_list": [
-        "Drama",
-        "Romance",
-        "War"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     }
   ]
 }

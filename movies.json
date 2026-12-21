@@ -4,7 +4,7 @@
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "date": "2026-12-15",
-      "rating": 6.7,
+      "rating": 6.6,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
       "runtime": 152,
@@ -17,32 +17,10 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
-      "backdrop_fg": null,
+      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1003596.png",
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
-    },
-    {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
       "id": 1623160,
@@ -65,6 +43,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
+    },
+    {
+      "id": 1368337,
+      "title": "The Odyssey",
+      "date": "2026-07-15",
+      "rating": 8,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "Defy the gods.",
+      "runtime": 173,
+      "runtime_text": "2h 53m",
+      "genres": "Adventure • Action • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
       "id": 1286656,
@@ -133,26 +133,6 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1515392,
-      "title": "Bad Day",
-      "date": "2026-12-11",
-      "rating": 6.2,
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "tagline": null,
-      "runtime": 103,
-      "runtime_text": "1h 43m",
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1515392.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io"
-    },
-    {
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
@@ -174,6 +154,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
+    },
+    {
+      "id": 1400940,
+      "title": "Clayface",
+      "date": "2026-10-19",
+      "rating": 7.7,
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "tagline": "Look fear in the face.",
+      "runtime": 109,
+      "runtime_text": "1h 49m",
+      "genres": "Horror • Thriller • Science Fiction",
+      "genres_list": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400940.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
     },
     {
       "id": 1381273,
@@ -200,6 +202,30 @@
   ],
   "anticipated": [
     {
+      "id": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "tagline": "One big angry family.",
+      "runtime": 96,
+      "runtime_text": "1h 36m",
+      "genres": "Adventure • Animation • Comedy • Family • Science Fiction",
+      "genres_list": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+    },
+    {
       "id": 1260649,
       "title": "Jumanji: Open World",
       "date": "2026-12-23",
@@ -220,27 +246,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
-    },
-    {
-      "id": 1421903,
-      "title": "Werwulf",
-      "date": "2026-12-24",
-      "rating": 0,
-      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "tagline": "Every nightmare has a beginning.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Horror • Fantasy",
-      "genres_list": [
-        "Horror",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     },
     {
       "id": 1591675,
@@ -285,28 +290,25 @@
       "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
     },
     {
-      "id": 1300926,
-      "title": "The Angry Birds Movie 3",
-      "date": "2026-12-23",
+      "id": 1421903,
+      "title": "Werwulf",
+      "date": "2026-12-24",
       "rating": 0,
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "tagline": "One big angry family.",
-      "runtime": 96,
-      "runtime_text": "1h 36m",
-      "genres": "Adventure • Animation • Comedy • Family • Science Fiction",
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "tagline": "Every nightmare has a beginning.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Horror • Fantasy",
       "genres_list": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Science Fiction"
+        "Horror",
+        "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     }
   ]
 }

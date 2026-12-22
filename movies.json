@@ -3,8 +3,8 @@
     {
       "id": 1003596,
       "title": "Avengers: Doomsday",
-      "date": "2026-12-15",
-      "rating": 6.7,
+      "date": "2026-12-16",
+      "rating": 6.6,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
       "runtime": 152,
@@ -23,26 +23,27 @@
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
     },
     {
-      "id": 1623160,
-      "title": "Proxies",
-      "date": "2026-12-11",
+      "id": 940009,
+      "title": "Ray Gunn",
+      "date": "2026-12-02",
       "rating": 7.9,
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "tagline": null,
-      "runtime": 126,
-      "runtime_text": "2h 6m",
-      "genres": "Mystery • Thriller • Crime",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "tagline": "Detectives for hire. Seriously, please hire them.",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
+      "genres": "Animation • Science Fiction • Crime • Mystery",
       "genres_list": [
-        "Mystery",
-        "Thriller",
-        "Crime"
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1623160.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/940009.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
+      "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
     },
     {
       "id": 1368337,
@@ -67,27 +68,26 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 940009,
-      "title": "Ray Gunn",
-      "date": "2026-12-02",
+      "id": 1623160,
+      "title": "Proxies",
+      "date": "2026-12-11",
       "rating": 7.9,
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "tagline": "Detectives for hire. Seriously, please hire them.",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Animation • Science Fiction • Crime • Mystery",
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "tagline": null,
+      "runtime": 126,
+      "runtime_text": "2h 6m",
+      "genres": "Mystery • Thriller • Crime",
       "genres_list": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
+        "Mystery",
+        "Thriller",
+        "Crime"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/940009.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1623160.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     }
   ],
   "trending": [
@@ -100,10 +100,11 @@
       "tagline": "The epic conclusion.",
       "runtime": 151,
       "runtime_text": "2h 31m",
-      "genres": "Science Fiction • Drama",
+      "genres": "Science Fiction • Drama • Action",
       "genres_list": [
         "Science Fiction",
-        "Drama"
+        "Drama",
+        "Action"
       ],
       "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop": null,
@@ -181,7 +182,7 @@
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
-      "rating": 7,
+      "rating": 7.1,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "tagline": "The cat's out of the bag.",
       "runtime": 108,
@@ -203,48 +204,6 @@
     }
   ],
   "anticipated": [
-    {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "tagline": "Two worlds collide. One final game.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Adventure • Comedy • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
-    },
-    {
-      "id": 1591675,
-      "title": "Look Back",
-      "date": "2026-09-11",
-      "rating": 8.5,
-      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-      "tagline": "Keep your eyes on my back and you'll grow too.",
-      "runtime": 100,
-      "runtime_text": "1h 40m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
-    },
     {
       "id": 1300926,
       "title": "The Angry Birds Movie 3",
@@ -278,17 +237,58 @@
       "tagline": "Every nightmare has a beginning.",
       "runtime": 121,
       "runtime_text": "2h 1m",
-      "genres": "Horror • Fantasy",
+      "genres": "Horror",
       "genres_list": [
-        "Horror",
-        "Fantasy"
+        "Horror"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
+    },
+    {
+      "id": 1591675,
+      "title": "Look Back",
+      "date": "2026-09-11",
+      "rating": 8.5,
+      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "tagline": "Keep your eyes on my back and you'll grow too.",
+      "runtime": 100,
+      "runtime_text": "1h 40m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/feIEhh07azcRtn2MocbFX3kWcjw.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "tagline": "Two worlds collide. One final game.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Adventure • Comedy • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
     },
     {
       "id": 1437981,

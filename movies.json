@@ -17,7 +17,7 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
-      "backdrop_fg": null,
+      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1003596.png",
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
@@ -68,26 +68,25 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 1623160,
-      "title": "Proxies",
-      "date": "2026-12-11",
-      "rating": 7.9,
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "tagline": null,
-      "runtime": 126,
-      "runtime_text": "2h 6m",
-      "genres": "Mystery • Thriller • Crime",
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 128,
+      "runtime_text": "2h 8m",
+      "genres": "Drama • History",
       "genres_list": [
-        "Mystery",
-        "Thriller",
-        "Crime"
+        "Drama",
+        "History"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1623160.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1286656.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     }
   ],
   "trending": [
@@ -136,31 +135,10 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8.1,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
-      "genres_list": [
-        "Drama",
-        "History"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
-    },
-    {
       "id": 1381273,
       "title": "Paper Tiger",
       "date": "2026-11-13",
-      "rating": 7.1,
+      "rating": 7,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "tagline": "All debts are paid in blood.",
       "runtime": 115,
@@ -201,9 +179,73 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1117898.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
+    },
+    {
+      "id": 1623160,
+      "title": "Proxies",
+      "date": "2026-12-11",
+      "rating": 7.9,
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "tagline": null,
+      "runtime": 126,
+      "runtime_text": "2h 6m",
+      "genres": "Mystery • Thriller • Crime",
+      "genres_list": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     }
   ],
   "anticipated": [
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "tagline": "Two worlds collide. One final game.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Adventure • Comedy • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
+    },
+    {
+      "id": 1421903,
+      "title": "Werwulf",
+      "date": "2026-12-24",
+      "rating": 0,
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "tagline": "Every nightmare has a beginning.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Horror",
+      "genres_list": [
+        "Horror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
+    },
     {
       "id": 1300926,
       "title": "The Angry Birds Movie 3",
@@ -229,26 +271,6 @@
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
     },
     {
-      "id": 1421903,
-      "title": "Werwulf",
-      "date": "2026-12-24",
-      "rating": 0,
-      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "tagline": "Every nightmare has a beginning.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Horror",
-      "genres_list": [
-        "Horror"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
-    },
-    {
       "id": 1591675,
       "title": "Look Back",
       "date": "2026-09-11",
@@ -267,28 +289,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
-    },
-    {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "tagline": "Two worlds collide. One final game.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Adventure • Comedy • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
     },
     {
       "id": 1437981,

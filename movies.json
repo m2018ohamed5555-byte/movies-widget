@@ -17,7 +17,7 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
-      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1003596.png",
+      "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
@@ -26,7 +26,7 @@
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
-      "rating": 7.9,
+      "rating": 7.8,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "tagline": "Detectives for hire. Seriously, please hire them.",
       "runtime": 120,
@@ -71,7 +71,7 @@
       "id": 1286656,
       "title": "I Play Rocky",
       "date": "2026-11-06",
-      "rating": 8,
+      "rating": 8.1,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "tagline": "The true underdog story.",
       "runtime": 128,
@@ -135,32 +135,31 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1381273,
-      "title": "Paper Tiger",
-      "date": "2026-11-13",
-      "rating": 7,
-      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "tagline": "All debts are paid in blood.",
-      "runtime": 115,
-      "runtime_text": "1h 55m",
-      "genres": "Crime • Drama • Thriller",
+      "id": 1585239,
+      "title": "Club Kid",
+      "date": "2026-11-04",
+      "rating": 8,
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "tagline": "Welcome to the family.",
+      "runtime": 122,
+      "runtime_text": "2h 2m",
+      "genres": "Drama • Comedy",
       "genres_list": [
-        "Crime",
         "Drama",
-        "Thriller"
+        "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1381273.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
+      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
     },
     {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
-      "rating": 7.1,
+      "rating": 7,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "tagline": "The cat's out of the bag.",
       "runtime": 108,
@@ -181,26 +180,26 @@
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     },
     {
-      "id": 1623160,
-      "title": "Proxies",
-      "date": "2026-12-11",
-      "rating": 7.9,
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "tagline": null,
-      "runtime": 126,
-      "runtime_text": "2h 6m",
-      "genres": "Mystery • Thriller • Crime",
+      "id": 791523,
+      "title": "Wildwood",
+      "date": "2026-10-22",
+      "rating": 8.3,
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "tagline": "How far would you go for those you love?",
+      "runtime": 132,
+      "runtime_text": "2h 12m",
+      "genres": "Animation • Fantasy • Adventure",
       "genres_list": [
-        "Mystery",
-        "Thriller",
-        "Crime"
+        "Animation",
+        "Fantasy",
+        "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
+      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
     }
   ],
   "anticipated": [
@@ -213,11 +212,12 @@
       "tagline": "Two worlds collide. One final game.",
       "runtime": 121,
       "runtime_text": "2h 1m",
-      "genres": "Adventure • Comedy • Fantasy",
+      "genres": "Adventure • Comedy • Fantasy • Action",
       "genres_list": [
         "Adventure",
         "Comedy",
-        "Fantasy"
+        "Fantasy",
+        "Action"
       ],
       "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdrop": null,
@@ -225,26 +225,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
-    },
-    {
-      "id": 1421903,
-      "title": "Werwulf",
-      "date": "2026-12-24",
-      "rating": 0,
-      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "tagline": "Every nightmare has a beginning.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Horror",
-      "genres_list": [
-        "Horror"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     },
     {
       "id": 1300926,
@@ -271,6 +251,26 @@
       "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
     },
     {
+      "id": 1421903,
+      "title": "Werwulf",
+      "date": "2026-12-24",
+      "rating": 0,
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "tagline": "Every nightmare has a beginning.",
+      "runtime": 121,
+      "runtime_text": "2h 1m",
+      "genres": "Horror",
+      "genres_list": [
+        "Horror"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
+    },
+    {
       "id": 1591675,
       "title": "Look Back",
       "date": "2026-09-11",
@@ -283,7 +283,7 @@
       "genres_list": [
         "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/feIEhh07azcRtn2MocbFX3kWcjw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
@@ -310,7 +310,7 @@
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
+      "trailer": "https://www.youtube.com/watch?v=wF_pSyIW8I0"
     }
   ]
 }

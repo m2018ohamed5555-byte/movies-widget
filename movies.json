@@ -26,7 +26,7 @@
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
-      "rating": 7.8,
+      "rating": 7.9,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "tagline": "Detectives for hire. Seriously, please hire them.",
       "runtime": 120,
@@ -68,25 +68,26 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8.1,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
+      "id": 1623160,
+      "title": "Proxies",
+      "date": "2026-12-11",
+      "rating": 7.9,
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "tagline": null,
+      "runtime": 126,
+      "runtime_text": "2h 6m",
+      "genres": "Mystery • Thriller • Crime",
       "genres_list": [
-        "Drama",
-        "History"
+        "Mystery",
+        "Thriller",
+        "Crime"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1286656.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1623160.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     }
   ],
   "trending": [
@@ -94,7 +95,7 @@
       "id": 1170608,
       "title": "Dune: Part Three",
       "date": "2026-12-15",
-      "rating": 7.4,
+      "rating": 7.5,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "tagline": "The epic conclusion.",
       "runtime": 151,
@@ -135,31 +136,31 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1585239,
-      "title": "Club Kid",
-      "date": "2026-11-04",
-      "rating": 8,
-      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "tagline": "Welcome to the family.",
-      "runtime": 122,
-      "runtime_text": "2h 2m",
-      "genres": "Drama • Comedy",
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8.1,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 128,
+      "runtime_text": "2h 8m",
+      "genres": "Drama • History",
       "genres_list": [
         "Drama",
-        "Comedy"
+        "History"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     },
     {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
-      "rating": 7,
+      "rating": 6.9,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "tagline": "The cat's out of the bag.",
       "runtime": 108,
@@ -180,26 +181,25 @@
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     },
     {
-      "id": 791523,
-      "title": "Wildwood",
-      "date": "2026-10-22",
-      "rating": 8.3,
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "tagline": "How far would you go for those you love?",
-      "runtime": 132,
-      "runtime_text": "2h 12m",
-      "genres": "Animation • Fantasy • Adventure",
+      "id": 1585239,
+      "title": "Club Kid",
+      "date": "2026-11-04",
+      "rating": 8,
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "tagline": "Welcome to the family.",
+      "runtime": 122,
+      "runtime_text": "2h 2m",
+      "genres": "Drama • Comedy",
       "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
+        "Drama",
+        "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
+      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
     }
   ],
   "anticipated": [
@@ -263,7 +263,7 @@
       "genres_list": [
         "Horror"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
@@ -291,26 +291,25 @@
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
-      "id": 1437981,
-      "title": "Coward",
-      "date": "2026-10-21",
-      "rating": 7.5,
-      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "id": 1145110,
+      "title": "King",
+      "date": "2026-12-24",
+      "rating": 0,
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "tagline": null,
-      "runtime": 127,
-      "runtime_text": "2h 7m",
-      "genres": "Drama • Romance • War",
+      "runtime": 197,
+      "runtime_text": "3h 17m",
+      "genres": "Action • Thriller",
       "genres_list": [
-        "Drama",
-        "Romance",
-        "War"
+        "Action",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1437981.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=wF_pSyIW8I0"
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
     }
   ]
 }

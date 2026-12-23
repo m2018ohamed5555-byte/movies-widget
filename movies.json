@@ -28,7 +28,7 @@
       "date": "2026-12-02",
       "rating": 7.9,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "tagline": "Detectives for hire. Seriously, please hire them.",
+      "tagline": "Everyone's a suspect.",
       "runtime": 120,
       "runtime_text": "2h 0m",
       "genres": "Animation • Science Fiction • Crime • Mystery",
@@ -68,26 +68,25 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 1623160,
-      "title": "Proxies",
-      "date": "2026-12-11",
-      "rating": 7.9,
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "tagline": null,
-      "runtime": 126,
-      "runtime_text": "2h 6m",
-      "genres": "Mystery • Thriller • Crime",
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8.1,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 128,
+      "runtime_text": "2h 8m",
+      "genres": "Drama • History",
       "genres_list": [
-        "Mystery",
-        "Thriller",
-        "Crime"
+        "Drama",
+        "History"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1623160.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1286656.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     }
   ],
   "trending": [
@@ -95,7 +94,7 @@
       "id": 1170608,
       "title": "Dune: Part Three",
       "date": "2026-12-15",
-      "rating": 7.4,
+      "rating": 7.5,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "tagline": "The epic conclusion.",
       "runtime": 151,
@@ -136,27 +135,6 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8.1,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
-      "genres_list": [
-        "Drama",
-        "History"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
-    },
-    {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
@@ -184,7 +162,7 @@
       "id": 1457866,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "date": "2026-11-25",
-      "rating": 7.6,
+      "rating": 7.7,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "tagline": "Penniless, pitiless... principled.",
       "runtime": 141,
@@ -201,6 +179,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
+    },
+    {
+      "id": 791523,
+      "title": "Wildwood",
+      "date": "2026-10-22",
+      "rating": 8.3,
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "tagline": "How far would you go for those you love?",
+      "runtime": 132,
+      "runtime_text": "2h 12m",
+      "genres": "Animation • Fantasy • Adventure",
+      "genres_list": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
     }
   ],
   "anticipated": [
@@ -208,7 +208,7 @@
       "id": 1260649,
       "title": "Jumanji: Open World",
       "date": "2026-12-23",
-      "rating": 0,
+      "rating": 7.6,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "tagline": "Two worlds collide. One final game.",
       "runtime": 121,
@@ -226,26 +226,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
-    },
-    {
-      "id": 1591675,
-      "title": "Look Back",
-      "date": "2026-09-11",
-      "rating": 8.5,
-      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-      "tagline": "Keep your eyes on my back and you'll grow too.",
-      "runtime": 100,
-      "runtime_text": "1h 40m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/plaDyKUe0MwEvwjSD1wD2MWUQQJ.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
       "id": 1300926,
@@ -277,7 +257,7 @@
       "date": "2026-12-24",
       "rating": 0,
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "tagline": "Every nightmare has a beginning.",
+      "tagline": "Devoureth all mankynde.",
       "runtime": 121,
       "runtime_text": "2h 1m",
       "genres": "Horror",
@@ -296,14 +276,15 @@
       "title": "Revenge",
       "date": "2026-12-23",
       "rating": 0,
-      "overview": "A detective agency run by women helps others accusing their partners of betrayal.",
+      "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
       "tagline": null,
-      "runtime": 0,
-      "runtime_text": null,
-      "genres": "Comedy • Thriller",
+      "runtime": 96,
+      "runtime_text": "1h 36m",
+      "genres": "Comedy • Thriller • Crime",
       "genres_list": [
         "Comedy",
-        "Thriller"
+        "Thriller",
+        "Crime"
       ],
       "poster": "https://image.tmdb.org/t/p/w342/ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg",
       "backdrop": null,
@@ -311,6 +292,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1620334.png",
       "badge": null,
       "trailer": null
+    },
+    {
+      "id": 1591675,
+      "title": "Look Back",
+      "date": "2026-09-11",
+      "rating": 8.5,
+      "overview": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
+      "tagline": "Keep your eyes on my back and you'll grow too.",
+      "runtime": 100,
+      "runtime_text": "1h 40m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/plaDyKUe0MwEvwjSD1wD2MWUQQJ.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     }
   ]
 }

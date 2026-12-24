@@ -68,25 +68,26 @@
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8.1,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
+      "id": 1457866,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "date": "2026-11-24",
+      "rating": 7.6,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "tagline": "Penniless, pitiless... principled.",
+      "runtime": 141,
+      "runtime_text": "2h 21m",
+      "genres": "Thriller • Comedy • Drama",
       "genres_list": [
-        "Drama",
-        "History"
+        "Thriller",
+        "Comedy",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1286656.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1457866.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
+      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     }
   ],
   "trending": [
@@ -138,7 +139,7 @@
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
-      "rating": 7,
+      "rating": 6.9,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "tagline": "The cat's out of the bag.",
       "runtime": 108,
@@ -159,98 +160,49 @@
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     },
     {
-      "id": 1457866,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "date": "2026-11-25",
-      "rating": 7.7,
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "tagline": "Penniless, pitiless... principled.",
-      "runtime": 141,
-      "runtime_text": "2h 21m",
-      "genres": "Thriller • Comedy • Drama",
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8.1,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 128,
+      "runtime_text": "2h 8m",
+      "genres": "Drama • History",
       "genres_list": [
-        "Thriller",
-        "Comedy",
-        "Drama"
+        "Drama",
+        "History"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
     },
     {
-      "id": 791523,
-      "title": "Wildwood",
-      "date": "2026-10-22",
-      "rating": 8.3,
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "tagline": "How far would you go for those you love?",
-      "runtime": 132,
-      "runtime_text": "2h 12m",
-      "genres": "Animation • Fantasy • Adventure",
+      "id": 1585239,
+      "title": "Club Kid",
+      "date": "2026-11-04",
+      "rating": 7.9,
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "tagline": "Welcome to the family.",
+      "runtime": 122,
+      "runtime_text": "2h 2m",
+      "genres": "Drama • Comedy",
       "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
+        "Drama",
+        "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
+      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
     }
   ],
   "anticipated": [
-    {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "date": "2026-12-23",
-      "rating": 7.6,
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "tagline": "Two worlds collide. One final game.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Adventure • Comedy • Fantasy • Action",
-      "genres_list": [
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Action"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1260649.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
-    },
-    {
-      "id": 1300926,
-      "title": "The Angry Birds Movie 3",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "tagline": "One big angry family.",
-      "runtime": 96,
-      "runtime_text": "1h 36m",
-      "genres": "Adventure • Animation • Comedy • Family • Science Fiction",
-      "genres_list": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Science Fiction"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300926.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY"
-    },
     {
       "id": 1421903,
       "title": "Werwulf",
@@ -272,28 +224,6 @@
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     },
     {
-      "id": 1620334,
-      "title": "Revenge",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-      "tagline": null,
-      "runtime": 96,
-      "runtime_text": "1h 36m",
-      "genres": "Comedy • Thriller • Crime",
-      "genres_list": [
-        "Comedy",
-        "Thriller",
-        "Crime"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1620334.png",
-      "badge": null,
-      "trailer": null
-    },
-    {
       "id": 1591675,
       "title": "Look Back",
       "date": "2026-09-11",
@@ -312,6 +242,69 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
+    },
+    {
+      "id": 1492198,
+      "title": "Artificial",
+      "date": "2026-12-25",
+      "rating": 0,
+      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+      "tagline": "Trust us.",
+      "runtime": 141,
+      "runtime_text": "2h 21m",
+      "genres": "Drama • Comedy",
+      "genres_list": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1492198.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw"
+    },
+    {
+      "id": 1372443,
+      "title": "Mr. Irrelevant",
+      "date": "2026-12-25",
+      "rating": 0,
+      "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+      "tagline": "He will change the way you see the world.",
+      "runtime": 125,
+      "runtime_text": "2h 5m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1372443.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=JekP9UleNaQ"
+    },
+    {
+      "id": 1619903,
+      "title": "The Unicorn That Said No",
+      "date": "2027-01-01",
+      "rating": 0,
+      "overview": "In the Forest of Hearts, a little, sweepity, swoopity, swappity, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover, the little critter does not behave unicorn-like at all. It just keeps saying no, so soon its family just calls it uNOcorn. One day, the uNOcorn breaks out of its cotton candy world and sets off to NOWHERE. On the way, he unexpectedly meets a raccoon that refuses to listen (HUHcoon), a watchdog that doesn‘t seem to care about anything (SOWHATchdog), and princess that always talks back (PrinceYES). The four of them make a pretty good team. Because even being stubborn is much more fun together.",
+      "tagline": null,
+      "runtime": 0,
+      "runtime_text": null,
+      "genres": "Animation • Fantasy • Family",
+      "genres_list": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": null
     }
   ]
 }

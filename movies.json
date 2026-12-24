@@ -71,7 +71,7 @@
       "id": 1457866,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "date": "2026-11-24",
-      "rating": 7.6,
+      "rating": 7.5,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "tagline": "Penniless, pitiless... principled.",
       "runtime": 141,
@@ -139,7 +139,7 @@
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
-      "rating": 6.9,
+      "rating": 7,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "tagline": "The cat's out of the bag.",
       "runtime": 108,
@@ -158,6 +158,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1117898.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
+    },
+    {
+      "id": 1145110,
+      "title": "King",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "tagline": null,
+      "runtime": 197,
+      "runtime_text": "3h 17m",
+      "genres": "Action • Thriller",
+      "genres_list": [
+        "Action",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
     },
     {
       "id": 1286656,
@@ -179,27 +200,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
-    },
-    {
-      "id": 1585239,
-      "title": "Club Kid",
-      "date": "2026-11-04",
-      "rating": 7.9,
-      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "tagline": "Welcome to the family.",
-      "runtime": 122,
-      "runtime_text": "2h 2m",
-      "genres": "Drama • Comedy",
-      "genres_list": [
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
     }
   ],
   "anticipated": [
@@ -285,21 +285,22 @@
       "trailer": "https://www.youtube.com/watch?v=JekP9UleNaQ"
     },
     {
-      "id": 1619903,
-      "title": "The Unicorn That Said No",
-      "date": "2027-01-01",
+      "id": 1504729,
+      "title": "Athimanoharam",
+      "date": "2026-12-24",
       "rating": 0,
-      "overview": "In the Forest of Hearts, a little, sweepity, swoopity, swappity, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover, the little critter does not behave unicorn-like at all. It just keeps saying no, so soon its family just calls it uNOcorn. One day, the uNOcorn breaks out of its cotton candy world and sets off to NOWHERE. On the way, he unexpectedly meets a raccoon that refuses to listen (HUHcoon), a watchdog that doesn‘t seem to care about anything (SOWHATchdog), and princess that always talks back (PrinceYES). The four of them make a pretty good team. Because even being stubborn is much more fun together.",
+      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
       "tagline": null,
-      "runtime": 0,
-      "runtime_text": null,
-      "genres": "Animation • Fantasy • Family",
+      "runtime": 180,
+      "runtime_text": "3h 0m",
+      "genres": "Crime • Drama • Thriller • Action",
       "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Family"
+        "Crime",
+        "Drama",
+        "Thriller",
+        "Action"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": null,

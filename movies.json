@@ -71,11 +71,11 @@
       "id": 1457866,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "date": "2026-11-24",
-      "rating": 7.5,
+      "rating": 7.4,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "tagline": "Penniless, pitiless... principled.",
-      "runtime": 141,
-      "runtime_text": "2h 21m",
+      "runtime": 143,
+      "runtime_text": "2h 23m",
       "genres": "Thriller • Comedy • Drama",
       "genres_list": [
         "Thriller",
@@ -95,7 +95,7 @@
       "id": 1170608,
       "title": "Dune: Part Three",
       "date": "2026-12-15",
-      "rating": 7.5,
+      "rating": 7.4,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "tagline": "The epic conclusion.",
       "runtime": 151,
@@ -136,6 +136,27 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "date": "2026-11-06",
+      "rating": 8,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "tagline": "The true underdog story.",
+      "runtime": 128,
+      "runtime_text": "2h 8m",
+      "genres": "Drama • History",
+      "genres_list": [
+        "Drama",
+        "History"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
+    },
+    {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
@@ -160,46 +181,25 @@
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     },
     {
-      "id": 1145110,
-      "title": "King",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "tagline": null,
-      "runtime": 197,
-      "runtime_text": "3h 17m",
-      "genres": "Action • Thriller",
-      "genres_list": [
-        "Action",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
-    },
-    {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8.1,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
+      "id": 1585239,
+      "title": "Club Kid",
+      "date": "2026-11-04",
+      "rating": 7.9,
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "tagline": "Welcome to the family.",
+      "runtime": 122,
+      "runtime_text": "2h 2m",
+      "genres": "Drama • Comedy",
       "genres_list": [
         "Drama",
-        "History"
+        "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
+      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
     }
   ],
   "anticipated": [
@@ -244,6 +244,27 @@
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
+      "id": 1395907,
+      "title": "Adhure Hum Adhure Tum",
+      "date": "2026-12-24",
+      "rating": 0,
+      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "tagline": null,
+      "runtime": 119,
+      "runtime_text": "1h 59m",
+      "genres": "Comedy • Romance",
+      "genres_list": [
+        "Comedy",
+        "Romance"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1395907.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=M2wxzsMf7Fw"
+    },
+    {
       "id": 1492198,
       "title": "Artificial",
       "date": "2026-12-25",
@@ -283,29 +304,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1372443.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=JekP9UleNaQ"
-    },
-    {
-      "id": 1504729,
-      "title": "Athimanoharam",
-      "date": "2026-12-24",
-      "rating": 0,
-      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-      "tagline": null,
-      "runtime": 180,
-      "runtime_text": "3h 0m",
-      "genres": "Crime • Drama • Thriller • Action",
-      "genres_list": [
-        "Crime",
-        "Drama",
-        "Thriller",
-        "Action"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": null
     }
   ]
 }

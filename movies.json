@@ -26,7 +26,7 @@
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
-      "rating": 7.8,
+      "rating": 7.9,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "tagline": "Everyone's a suspect.",
       "runtime": 120,
@@ -136,6 +136,27 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
+      "id": 1585239,
+      "title": "Club Kid",
+      "date": "2026-11-04",
+      "rating": 7.9,
+      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "tagline": "Welcome to the family.",
+      "runtime": 122,
+      "runtime_text": "2h 2m",
+      "genres": "Drama • Comedy",
+      "genres_list": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
+    },
+    {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
@@ -160,47 +181,26 @@
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     },
     {
-      "id": 1585239,
-      "title": "Club Kid",
-      "date": "2026-11-04",
-      "rating": 7.9,
-      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "tagline": "Welcome to the family.",
-      "runtime": 122,
-      "runtime_text": "2h 2m",
-      "genres": "Drama • Comedy",
+      "id": 1623160,
+      "title": "Proxies",
+      "date": "2026-12-11",
+      "rating": 7.8,
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "tagline": null,
+      "runtime": 126,
+      "runtime_text": "2h 6m",
+      "genres": "Mystery • Thriller • Crime",
       "genres_list": [
-        "Drama",
-        "Comedy"
+        "Mystery",
+        "Thriller",
+        "Crime"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
-    },
-    {
-      "id": 791523,
-      "title": "Wildwood",
-      "date": "2026-10-22",
-      "rating": 8.3,
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "tagline": "How far would you go for those you love?",
-      "runtime": 132,
-      "runtime_text": "2h 12m",
-      "genres": "Animation • Fantasy • Adventure",
-      "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
     }
   ],
   "anticipated": [
@@ -223,6 +223,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
+    },
+    {
+      "id": 1579433,
+      "title": "Mission: Cross 2",
+      "date": "2026-12-25",
+      "rating": 0,
+      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "tagline": "Teamwork, leveled up. The action couple returns.",
+      "runtime": 113,
+      "runtime_text": "1h 53m",
+      "genres": "Action • Comedy",
+      "genres_list": [
+        "Action",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1579433.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY"
     },
     {
       "id": 1372443,
@@ -286,27 +307,6 @@
       "logo": null,
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
-    },
-    {
-      "id": 1727549,
-      "title": "Haunted Carnival",
-      "date": "2026-12-25",
-      "rating": 0,
-      "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
-      "tagline": null,
-      "runtime": 95,
-      "runtime_text": "1h 35m",
-      "genres": "Horror • Thriller",
-      "genres_list": [
-        "Horror",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": null
     }
   ]
 }

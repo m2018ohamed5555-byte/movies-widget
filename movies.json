@@ -15,7 +15,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -26,7 +26,7 @@
       "id": 940009,
       "title": "Ray Gunn",
       "date": "2026-12-02",
-      "rating": 7.9,
+      "rating": 7.8,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "tagline": "Everyone's a suspect.",
       "runtime": 120,
@@ -44,6 +44,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
+    },
+    {
+      "id": 1457866,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "date": "2026-11-24",
+      "rating": 7.4,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "tagline": "Penniless, pitiless... principled.",
+      "runtime": 143,
+      "runtime_text": "2h 23m",
+      "genres": "Comedy • Drama • Crime",
+      "genres_list": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1457866.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     },
     {
       "id": 1368337,
@@ -66,28 +88,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
-    },
-    {
-      "id": 1457866,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "date": "2026-11-24",
-      "rating": 7.4,
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "tagline": "Penniless, pitiless... principled.",
-      "runtime": 143,
-      "runtime_text": "2h 23m",
-      "genres": "Thriller • Comedy • Drama",
-      "genres_list": [
-        "Thriller",
-        "Comedy",
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1457866.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     }
   ],
   "trending": [
@@ -136,31 +136,10 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "date": "2026-11-06",
-      "rating": 8,
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "tagline": "The true underdog story.",
-      "runtime": 128,
-      "runtime_text": "2h 8m",
-      "genres": "Drama • History",
-      "genres_list": [
-        "Drama",
-        "History"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1286656.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
-    },
-    {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
-      "rating": 7,
+      "rating": 7.1,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "tagline": "The cat's out of the bag.",
       "runtime": 108,
@@ -200,29 +179,31 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
+    },
+    {
+      "id": 791523,
+      "title": "Wildwood",
+      "date": "2026-10-22",
+      "rating": 8.3,
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "tagline": "How far would you go for those you love?",
+      "runtime": 132,
+      "runtime_text": "2h 12m",
+      "genres": "Animation • Fantasy • Adventure",
+      "genres_list": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
     }
   ],
   "anticipated": [
-    {
-      "id": 1421903,
-      "title": "Werwulf",
-      "date": "2026-12-24",
-      "rating": 0,
-      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "tagline": "Devoureth all mankynde.",
-      "runtime": 121,
-      "runtime_text": "2h 1m",
-      "genres": "Horror",
-      "genres_list": [
-        "Horror"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1421903.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
-    },
     {
       "id": 1591675,
       "title": "Look Back",
@@ -244,25 +225,24 @@
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
-      "id": 1395907,
-      "title": "Adhure Hum Adhure Tum",
-      "date": "2026-12-24",
+      "id": 1372443,
+      "title": "Mr. Irrelevant",
+      "date": "2026-12-25",
       "rating": 0,
-      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
-      "tagline": null,
-      "runtime": 119,
-      "runtime_text": "1h 59m",
-      "genres": "Comedy • Romance",
+      "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+      "tagline": "He will change the way you see the world.",
+      "runtime": 125,
+      "runtime_text": "2h 5m",
+      "genres": "Drama",
       "genres_list": [
-        "Comedy",
-        "Romance"
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1395907.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1372443.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=M2wxzsMf7Fw"
+      "trailer": "https://www.youtube.com/watch?v=JekP9UleNaQ"
     },
     {
       "id": 1492198,
@@ -286,24 +266,47 @@
       "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw"
     },
     {
-      "id": 1372443,
-      "title": "Mr. Irrelevant",
-      "date": "2026-12-25",
+      "id": 1214368,
+      "title": "Golmaal 5",
+      "date": "2027-01-08",
       "rating": 0,
-      "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
-      "tagline": "He will change the way you see the world.",
-      "runtime": 125,
-      "runtime_text": "2h 5m",
-      "genres": "Drama",
+      "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+      "tagline": "Five friends. One dream. A whole lot of chaos!",
+      "runtime": 150,
+      "runtime_text": "2h 30m",
+      "genres": "Action • Comedy • Horror",
       "genres_list": [
-        "Drama"
+        "Action",
+        "Comedy",
+        "Horror"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1372443.png",
+      "logo": null,
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=JekP9UleNaQ"
+      "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
+    },
+    {
+      "id": 1727549,
+      "title": "Haunted Carnival",
+      "date": "2026-12-25",
+      "rating": 0,
+      "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
+      "tagline": null,
+      "runtime": 95,
+      "runtime_text": "1h 35m",
+      "genres": "Horror • Thriller",
+      "genres_list": [
+        "Horror",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": null
     }
   ]
 }

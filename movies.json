@@ -15,7 +15,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -136,6 +136,27 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
+      "id": 1145110,
+      "title": "King",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "tagline": "In the world of KING, everyone has a game to play!",
+      "runtime": 197,
+      "runtime_text": "3h 17m",
+      "genres": "Action • Thriller",
+      "genres_list": [
+        "Action",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
+    },
+    {
       "id": 1585239,
       "title": "Club Kid",
       "date": "2026-11-04",
@@ -157,50 +178,25 @@
       "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
     },
     {
-      "id": 1117898,
-      "title": "The Cat in the Hat",
-      "date": "2026-10-31",
-      "rating": 7.1,
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "tagline": "The cat's out of the bag.",
-      "runtime": 108,
-      "runtime_text": "1h 48m",
-      "genres": "Animation • Fantasy • Adventure • Family • Comedy",
+      "id": 1579433,
+      "title": "Mission: Cross 2",
+      "date": "2026-12-25",
+      "rating": 0,
+      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "tagline": "Teamwork, leveled up. The action couple returns.",
+      "runtime": 113,
+      "runtime_text": "1h 53m",
+      "genres": "Action • Comedy",
       "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
+        "Action",
         "Comedy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/kq6Hm9Rv4CnXJx8gx8db0DXXnPv.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1117898.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1579433.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
-    },
-    {
-      "id": 1623160,
-      "title": "Proxies",
-      "date": "2026-12-11",
-      "rating": 7.8,
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "tagline": null,
-      "runtime": 126,
-      "runtime_text": "2h 6m",
-      "genres": "Mystery • Thriller • Crime",
-      "genres_list": [
-        "Mystery",
-        "Thriller",
-        "Crime"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1623160.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w"
+      "trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY"
     }
   ],
   "anticipated": [
@@ -223,27 +219,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
-    },
-    {
-      "id": 1579433,
-      "title": "Mission: Cross 2",
-      "date": "2026-12-25",
-      "rating": 0,
-      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-      "tagline": "Teamwork, leveled up. The action couple returns.",
-      "runtime": 113,
-      "runtime_text": "1h 53m",
-      "genres": "Action • Comedy",
-      "genres_list": [
-        "Action",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1579433.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY"
     },
     {
       "id": 1372443,
@@ -307,6 +282,27 @@
       "logo": null,
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
+    },
+    {
+      "id": 1727549,
+      "title": "Haunted Carnival",
+      "date": "2026-12-25",
+      "rating": 0,
+      "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
+      "tagline": null,
+      "runtime": 95,
+      "runtime_text": "1h 35m",
+      "genres": "Horror • Thriller",
+      "genres_list": [
+        "Horror",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": null
     }
   ]
 }

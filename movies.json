@@ -157,6 +157,27 @@
       "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
     },
     {
+      "id": 1145110,
+      "title": "King",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "tagline": "In the world of KING, everyone has a game to play!",
+      "runtime": 197,
+      "runtime_text": "3h 17m",
+      "genres": "Action • Thriller",
+      "genres_list": [
+        "Action",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
+    },
+    {
       "id": 1117898,
       "title": "The Cat in the Hat",
       "date": "2026-10-31",
@@ -179,27 +200,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1117898.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
-    },
-    {
-      "id": 1585239,
-      "title": "Club Kid",
-      "date": "2026-11-04",
-      "rating": 7.9,
-      "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "tagline": "Welcome to the family.",
-      "runtime": 122,
-      "runtime_text": "2h 2m",
-      "genres": "Drama • Comedy",
-      "genres_list": [
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
     }
   ],
   "anticipated": [

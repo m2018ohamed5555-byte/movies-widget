@@ -15,12 +15,34 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+    },
+    {
+      "id": 1457866,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "date": "2026-11-24",
+      "rating": 7.4,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "tagline": "Penniless, pitiless... principled.",
+      "runtime": 143,
+      "runtime_text": "2h 23m",
+      "genres": "Comedy • Drama • Crime",
+      "genres_list": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1457866.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     },
     {
       "id": 940009,
@@ -44,28 +66,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
-    },
-    {
-      "id": 1457866,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "date": "2026-11-24",
-      "rating": 7.4,
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "tagline": "Penniless, pitiless... principled.",
-      "runtime": 143,
-      "runtime_text": "2h 23m",
-      "genres": "Comedy • Drama • Crime",
-      "genres_list": [
-        "Comedy",
-        "Drama",
-        "Crime"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1457866.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     },
     {
       "id": 1368337,
@@ -136,25 +136,49 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1145110,
-      "title": "King",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "tagline": "In the world of KING, everyone has a game to play!",
-      "runtime": 197,
-      "runtime_text": "3h 17m",
+      "id": 1562642,
+      "title": "Ghost Soldier",
+      "date": "2026-11-04",
+      "rating": 8.2,
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "tagline": "Heaven sent. Hell to pay.",
+      "runtime": 90,
+      "runtime_text": "1h 30m",
       "genres": "Action • Thriller",
       "genres_list": [
         "Action",
         "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
+      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
+    },
+    {
+      "id": 1117898,
+      "title": "The Cat in the Hat",
+      "date": "2026-10-31",
+      "rating": 7,
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "tagline": "The cat's out of the bag.",
+      "runtime": 108,
+      "runtime_text": "1h 48m",
+      "genres": "Animation • Fantasy • Adventure • Family • Comedy",
+      "genres_list": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1117898.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     },
     {
       "id": 1585239,
@@ -176,27 +200,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
-    },
-    {
-      "id": 1579433,
-      "title": "Mission: Cross 2",
-      "date": "2026-12-25",
-      "rating": 0,
-      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-      "tagline": "Teamwork, leveled up. The action couple returns.",
-      "runtime": 113,
-      "runtime_text": "1h 53m",
-      "genres": "Action • Comedy",
-      "genres_list": [
-        "Action",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/kq6Hm9Rv4CnXJx8gx8db0DXXnPv.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1579433.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=aDrr_NnPoAY"
     }
   ],
   "anticipated": [
@@ -221,47 +224,6 @@
       "trailer": "https://www.youtube.com/watch?v=DeIUm7m_4q4"
     },
     {
-      "id": 1372443,
-      "title": "Mr. Irrelevant",
-      "date": "2026-12-25",
-      "rating": 0,
-      "overview": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
-      "tagline": "He will change the way you see the world.",
-      "runtime": 125,
-      "runtime_text": "2h 5m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1372443.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=JekP9UleNaQ"
-    },
-    {
-      "id": 1492198,
-      "title": "Artificial",
-      "date": "2026-12-25",
-      "rating": 0,
-      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-      "tagline": "Trust us.",
-      "runtime": 141,
-      "runtime_text": "2h 21m",
-      "genres": "Drama • Comedy",
-      "genres_list": [
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1492198.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw"
-    },
-    {
       "id": 1214368,
       "title": "Golmaal 5",
       "date": "2027-01-08",
@@ -284,25 +246,70 @@
       "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
     },
     {
-      "id": 1727549,
-      "title": "Haunted Carnival",
-      "date": "2026-12-25",
+      "id": 1619903,
+      "title": "The Unicorn That Said No",
+      "date": "2027-01-01",
       "rating": 0,
-      "overview": "As the carnival turns into a death trap, the guests must survive challenges while carnival freaks hunt every single one of them.",
+      "overview": "In the Forest of Hearts, a little, sweepity, swoopity, swappity, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover, the little critter does not behave unicorn-like at all. It just keeps saying no, so soon its family just calls it uNOcorn. One day, the uNOcorn breaks out of its cotton candy world and sets off to NOWHERE. On the way, he unexpectedly meets a raccoon that refuses to listen (HUHcoon), a watchdog that doesn‘t seem to care about anything (SOWHATchdog), and princess that always talks back (PrinceYES). The four of them make a pretty good team. Because even being stubborn is much more fun together.",
       "tagline": null,
-      "runtime": 95,
-      "runtime_text": "1h 35m",
-      "genres": "Horror • Thriller",
+      "runtime": 0,
+      "runtime_text": null,
+      "genres": "Animation • Fantasy • Family",
       "genres_list": [
-        "Horror",
-        "Thriller"
+        "Animation",
+        "Fantasy",
+        "Family"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/aqDl3kIe4hKadA53kzND8HKCcSr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": null,
       "badge": null,
       "trailer": null
+    },
+    {
+      "id": 1419019,
+      "title": "Dawn of Soengsang",
+      "date": "2026-12-31",
+      "rating": 0,
+      "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
+      "tagline": "The ultimate squad assembles!",
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Action • Horror • Adventure",
+      "genres_list": [
+        "Action",
+        "Horror",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM"
+    },
+    {
+      "id": 1151265,
+      "title": "Cloud Girl",
+      "date": "2026-07-22",
+      "rating": 0,
+      "overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
+      "tagline": null,
+      "runtime": 88,
+      "runtime_text": "1h 28m",
+      "genres": "Animation • Adventure • Fantasy",
+      "genres_list": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1151265.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=UdLKENyhjKM"
     }
   ]
 }

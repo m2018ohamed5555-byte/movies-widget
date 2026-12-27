@@ -26,7 +26,7 @@
       "id": 1457866,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "date": "2026-11-24",
-      "rating": 7.4,
+      "rating": 7.3,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "tagline": "Penniless, pitiless... principled.",
       "runtime": 143,
@@ -156,27 +156,6 @@
       "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
     },
     {
-      "id": 1145110,
-      "title": "King",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "tagline": "In the world of KING, everyone has a game to play!",
-      "runtime": 197,
-      "runtime_text": "3h 17m",
-      "genres": "Action • Thriller",
-      "genres_list": [
-        "Action",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
-    },
-    {
       "id": 1585239,
       "title": "Club Kid",
       "date": "2026-11-04",
@@ -196,6 +175,30 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1585239.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw"
+    },
+    {
+      "id": 1117898,
+      "title": "The Cat in the Hat",
+      "date": "2026-10-31",
+      "rating": 7,
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "tagline": "The cat's out of the bag.",
+      "runtime": 108,
+      "runtime_text": "1h 48m",
+      "genres": "Animation • Fantasy • Adventure • Family • Comedy",
+      "genres_list": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1117898.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4"
     }
   ],
   "anticipated": [

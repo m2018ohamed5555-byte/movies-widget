@@ -26,7 +26,7 @@
       "id": 1457866,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "date": "2026-11-24",
-      "rating": 7.3,
+      "rating": 7.4,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "tagline": "Penniless, pitiless... principled.",
       "runtime": 143,
@@ -42,6 +42,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
+    },
+    {
+      "id": 1562642,
+      "title": "Ghost Soldier",
+      "date": "2026-11-04",
+      "rating": 7.7,
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "tagline": "Heaven sent. Hell to pay.",
+      "runtime": 90,
+      "runtime_text": "1h 30m",
+      "genres": "Action • Thriller",
+      "genres_list": [
+        "Action",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1562642.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
     },
     {
       "id": 1368337,
@@ -64,27 +85,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
-    },
-    {
-      "id": 1562642,
-      "title": "Ghost Soldier",
-      "date": "2026-11-04",
-      "rating": 7.7,
-      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "tagline": "Heaven sent. Hell to pay.",
-      "runtime": 90,
-      "runtime_text": "1h 30m",
-      "genres": "Action • Thriller",
-      "genres_list": [
-        "Action",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1562642.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
     }
   ],
   "trending": [
@@ -133,27 +133,6 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1567605,
-      "title": "Ebenezer",
-      "date": "2026-11-11",
-      "rating": 7.5,
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "tagline": "Before he was Scrooge, he was…",
-      "runtime": 115,
-      "runtime_text": "1h 55m",
-      "genres": "Fantasy • Comedy",
-      "genres_list": [
-        "Fantasy",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1567605.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
-    },
-    {
       "id": 1300968,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "date": "2026-11-18",
@@ -176,6 +155,27 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
     },
     {
+      "id": 1567605,
+      "title": "Ebenezer",
+      "date": "2026-11-11",
+      "rating": 7.5,
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "tagline": "Before he was Scrooge, he was…",
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Fantasy • Comedy",
+      "genres_list": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1567605.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
+    },
+    {
       "id": 1248832,
       "title": "Digger",
       "date": "2026-09-28",
@@ -184,10 +184,10 @@
       "tagline": "A man. A plan. A meltdown.",
       "runtime": 129,
       "runtime_text": "2h 9m",
-      "genres": "Drama • Comedy",
+      "genres": "Comedy • Drama",
       "genres_list": [
-        "Drama",
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
       "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "backdrop": null,
@@ -236,7 +236,7 @@
       "poster": "https://image.tmdb.org/t/p/w342/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1214368.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
     },
@@ -267,14 +267,15 @@
       "title": "Pendulum",
       "date": "2026-12-31",
       "rating": 0,
-      "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+      "overview": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Rose, Patrick's paranoia mounts over whether they're dealing with a cult—or his own unraveling grip on reality.",
       "tagline": "Surrender completely.",
       "runtime": 109,
       "runtime_text": "1h 49m",
-      "genres": "Horror • Mystery",
+      "genres": "Mystery • Horror • Thriller",
       "genres_list": [
+        "Mystery",
         "Horror",
-        "Mystery"
+        "Thriller"
       ],
       "poster": "https://image.tmdb.org/t/p/w342/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
       "backdrop": null,

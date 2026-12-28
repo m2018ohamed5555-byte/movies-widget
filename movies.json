@@ -44,29 +44,6 @@
       "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     },
     {
-      "id": 940009,
-      "title": "Ray Gunn",
-      "date": "2026-12-02",
-      "rating": 7.9,
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "tagline": "Everyone's a suspect.",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Animation • Science Fiction • Crime • Mystery",
-      "genres_list": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/940009.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/940009.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=oAmCTknTA6I"
-    },
-    {
       "id": 1368337,
       "title": "The Odyssey",
       "date": "2026-07-15",
@@ -87,6 +64,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
+    },
+    {
+      "id": 1562642,
+      "title": "Ghost Soldier",
+      "date": "2026-11-04",
+      "rating": 7.7,
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "tagline": "Heaven sent. Hell to pay.",
+      "runtime": 90,
+      "runtime_text": "1h 30m",
+      "genres": "Action • Thriller",
+      "genres_list": [
+        "Action",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1562642.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
     }
   ],
   "trending": [
@@ -135,27 +133,6 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1562642,
-      "title": "Ghost Soldier",
-      "date": "2026-11-04",
-      "rating": 7.7,
-      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "tagline": "Heaven sent. Hell to pay.",
-      "runtime": 90,
-      "runtime_text": "1h 30m",
-      "genres": "Action • Thriller",
-      "genres_list": [
-        "Action",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
-    },
-    {
       "id": 1567605,
       "title": "Ebenezer",
       "date": "2026-11-11",
@@ -177,25 +154,47 @@
       "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
     },
     {
-      "id": 1145110,
-      "title": "King",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
-      "tagline": "In the world of KING, everyone has a game to play!",
-      "runtime": 197,
-      "runtime_text": "3h 17m",
-      "genres": "Action • Thriller",
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.6,
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
       "genres_list": [
+        "Science Fiction",
         "Action",
-        "Thriller"
+        "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+    },
+    {
+      "id": 1248832,
+      "title": "Digger",
+      "date": "2026-09-28",
+      "rating": 7.4,
+      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "tagline": "A man. A plan. A meltdown.",
+      "runtime": 129,
+      "runtime_text": "2h 9m",
+      "genres": "Drama • Comedy",
+      "genres_list": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1248832.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=job8V254NAE"
     }
   ],
   "anticipated": [
@@ -212,7 +211,7 @@
       "genres_list": [
         "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/plaDyKUe0MwEvwjSD1wD2MWUQQJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1591675.png",
@@ -264,6 +263,27 @@
       "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM"
     },
     {
+      "id": 1380163,
+      "title": "Pendulum",
+      "date": "2026-12-31",
+      "rating": 0,
+      "overview": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+      "tagline": "Surrender completely.",
+      "runtime": 109,
+      "runtime_text": "1h 49m",
+      "genres": "Horror • Mystery",
+      "genres_list": [
+        "Horror",
+        "Mystery"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1380163.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=0z9o6EP6wvw"
+    },
+    {
       "id": 1619903,
       "title": "The Unicorn That Said No",
       "date": "2027-01-01",
@@ -284,28 +304,6 @@
       "logo": null,
       "badge": null,
       "trailer": null
-    },
-    {
-      "id": 1151265,
-      "title": "Cloud Girl",
-      "date": "2026-07-22",
-      "rating": 0,
-      "overview": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
-      "tagline": null,
-      "runtime": 88,
-      "runtime_text": "1h 28m",
-      "genres": "Animation • Adventure • Fantasy",
-      "genres_list": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1151265.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=UdLKENyhjKM"
     }
   ]
 }

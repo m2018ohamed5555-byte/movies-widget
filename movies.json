@@ -4,7 +4,7 @@
       "id": 1003596,
       "title": "Avengers: Doomsday",
       "date": "2026-12-16",
-      "rating": 6.6,
+      "rating": 6.5,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "tagline": "Meet your doom.",
       "runtime": 152,
@@ -44,10 +44,32 @@
       "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     },
     {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.6,
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
+      "genres_list": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1300968.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+    },
+    {
       "id": 1562642,
       "title": "Ghost Soldier",
       "date": "2026-11-04",
-      "rating": 7.7,
+      "rating": 7.6,
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "tagline": "Heaven sent. Hell to pay.",
       "runtime": 90,
@@ -63,28 +85,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
-    },
-    {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
-      "genres_list": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     }
   ],
   "trending": [
@@ -133,28 +133,6 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.6,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Science Fiction • Action • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
-    },
-    {
       "id": 1567605,
       "title": "Ebenezer",
       "date": "2026-11-11",
@@ -176,25 +154,47 @@
       "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
     },
     {
-      "id": 1248832,
-      "title": "Digger",
-      "date": "2026-09-28",
-      "rating": 7.4,
-      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "tagline": "A man. A plan. A meltdown.",
-      "runtime": 129,
-      "runtime_text": "2h 9m",
-      "genres": "Comedy • Drama",
+      "id": 1145110,
+      "title": "King",
+      "date": "2026-12-23",
+      "rating": 0,
+      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+      "tagline": "In the world of KING, everyone has a game to play!",
+      "runtime": 197,
+      "runtime_text": "3h 17m",
+      "genres": "Action • Thriller",
       "genres_list": [
-        "Comedy",
-        "Drama"
+        "Action",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1248832.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=job8V254NAE"
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
+    },
+    {
+      "id": 1368337,
+      "title": "The Odyssey",
+      "date": "2026-07-15",
+      "rating": 8,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "Defy the gods.",
+      "runtime": 173,
+      "runtime_text": "2h 53m",
+      "genres": "Adventure • Action • Fantasy",
+      "genres_list": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
     }
   ],
   "anticipated": [

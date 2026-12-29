@@ -15,7 +15,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -26,7 +26,7 @@
       "id": 1457866,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "date": "2026-11-24",
-      "rating": 7.4,
+      "rating": 7.3,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "tagline": "Penniless, pitiless... principled.",
       "runtime": 143,
@@ -48,7 +48,7 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "date": "2026-11-18",
       "rating": 7.6,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
       "tagline": "Welcome to the Second Quarter Quell.",
       "runtime": 159,
       "runtime_text": "2h 39m",
@@ -69,7 +69,7 @@
       "id": 1562642,
       "title": "Ghost Soldier",
       "date": "2026-11-04",
-      "rating": 7.6,
+      "rating": 7.7,
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "tagline": "Heaven sent. Hell to pay.",
       "runtime": 90,
@@ -154,25 +154,25 @@
       "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
     },
     {
-      "id": 1145110,
-      "title": "King",
-      "date": "2026-12-23",
-      "rating": 0,
-      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
-      "tagline": "In the world of KING, everyone has a game to play!",
-      "runtime": 197,
-      "runtime_text": "3h 17m",
-      "genres": "Action • Thriller",
+      "id": 1248832,
+      "title": "Digger",
+      "date": "2026-09-28",
+      "rating": 7.4,
+      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "tagline": "A man. A plan. A meltdown.",
+      "runtime": 129,
+      "runtime_text": "2h 9m",
+      "genres": "Comedy • Drama",
       "genres_list": [
-        "Action",
-        "Thriller"
+        "Comedy",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1145110.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1248832.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
+      "trailer": "https://www.youtube.com/watch?v=job8V254NAE"
     },
     {
       "id": 1368337,
@@ -241,26 +241,44 @@
       "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
     },
     {
-      "id": 1419019,
-      "title": "Dawn of Soengsang",
+      "id": 1890369,
+      "title": "Gay Guy Straight Guy Situation",
+      "date": "2027-01-09",
+      "rating": 0,
+      "overview": "Two friends find themselves in an odd situation that ultimately deepens their connection.",
+      "tagline": "This is gonna ruin our friendship.",
+      "runtime": 125,
+      "runtime_text": "2h 5m",
+      "genres": "Comedy",
+      "genres_list": [
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/tm3CsFvR4oMqTL8GFpEENNlINs9.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1890369.png",
+      "badge": null,
+      "trailer": null
+    },
+    {
+      "id": 1399459,
+      "title": "Eurotrash",
       "date": "2026-12-31",
       "rating": 0,
-      "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
-      "tagline": "The ultimate squad assembles!",
-      "runtime": 115,
-      "runtime_text": "1h 55m",
-      "genres": "Action • Horror • Adventure",
+      "overview": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
+      "tagline": null,
+      "runtime": 95,
+      "runtime_text": "1h 35m",
+      "genres": "Drama",
       "genres_list": [
-        "Action",
-        "Horror",
-        "Adventure"
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": null,
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM"
+      "trailer": null
     },
     {
       "id": 1380163,
@@ -283,28 +301,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1380163.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=0z9o6EP6wvw"
-    },
-    {
-      "id": 1619903,
-      "title": "The Unicorn That Said No",
-      "date": "2027-01-01",
-      "rating": 0,
-      "overview": "In the Forest of Hearts, a little, sweepity, swoopity, swappity, sweet unicorn is born. But even though everyone is very lilacly-loving to it and constantly feeds it with sweet lucky clover, the little critter does not behave unicorn-like at all. It just keeps saying no, so soon its family just calls it uNOcorn. One day, the uNOcorn breaks out of its cotton candy world and sets off to NOWHERE. On the way, he unexpectedly meets a raccoon that refuses to listen (HUHcoon), a watchdog that doesn‘t seem to care about anything (SOWHATchdog), and princess that always talks back (PrinceYES). The four of them make a pretty good team. Because even being stubborn is much more fun together.",
-      "tagline": null,
-      "runtime": 0,
-      "runtime_text": null,
-      "genres": "Animation • Fantasy • Family",
-      "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Family"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": null
     }
   ]
 }

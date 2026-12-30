@@ -44,25 +44,26 @@
       "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     },
     {
-      "id": 1562642,
-      "title": "Ghost Soldier",
-      "date": "2026-11-04",
-      "rating": 7.6,
-      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "tagline": "Heaven sent. Hell to pay.",
-      "runtime": 90,
-      "runtime_text": "1h 30m",
-      "genres": "Action • Thriller",
+      "id": 1368337,
+      "title": "The Odyssey",
+      "date": "2026-07-15",
+      "rating": 8,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "tagline": "Defy the gods.",
+      "runtime": 173,
+      "runtime_text": "2h 53m",
+      "genres": "Adventure • Action • Fantasy",
       "genres_list": [
+        "Adventure",
         "Action",
-        "Thriller"
+        "Fantasy"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1562642.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1368337.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
+      "trailer": "https://www.youtube.com/watch?v=Pd_5BHyE6K8"
     },
     {
       "id": 1567605,
@@ -71,8 +72,8 @@
       "rating": 7.5,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "tagline": "Before he was Scrooge, he was…",
-      "runtime": 116,
-      "runtime_text": "1h 56m",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
       "genres": "Fantasy • Comedy",
       "genres_list": [
         "Fantasy",
@@ -110,28 +111,6 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.6,
-      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Science Fiction • Action • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
-    },
-    {
       "id": 969681,
       "title": "Spider-Man: Brand New Day",
       "date": "2026-07-29",
@@ -152,6 +131,28 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/969681.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
+    },
+    {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.6,
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
+      "genres_list": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
     },
     {
       "id": 1248832,
@@ -175,26 +176,25 @@
       "trailer": "https://www.youtube.com/watch?v=job8V254NAE"
     },
     {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "date": "2026-07-15",
-      "rating": 8,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "tagline": "Defy the gods.",
-      "runtime": 173,
-      "runtime_text": "2h 53m",
-      "genres": "Adventure • Action • Fantasy",
+      "id": 1562642,
+      "title": "Ghost Soldier",
+      "date": "2026-11-04",
+      "rating": 7.6,
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "tagline": "Heaven sent. Hell to pay.",
+      "runtime": 90,
+      "runtime_text": "1h 30m",
+      "genres": "Action • Thriller",
       "genres_list": [
-        "Adventure",
         "Action",
-        "Fantasy"
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1368337.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Pd_5BHyE6K8"
+      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
     }
   ],
   "anticipated": [

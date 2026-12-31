@@ -69,7 +69,7 @@
       "id": 1562642,
       "title": "Ghost Soldier",
       "date": "2026-11-04",
-      "rating": 7.5,
+      "rating": 7.6,
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "tagline": "Heaven sent. Hell to pay.",
       "runtime": 90,
@@ -264,26 +264,6 @@
       "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
     },
     {
-      "id": 1399459,
-      "title": "Eurotrash",
-      "date": "2026-12-31",
-      "rating": 0,
-      "overview": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
-      "tagline": null,
-      "runtime": 95,
-      "runtime_text": "1h 35m",
-      "genres": "Drama",
-      "genres_list": [
-        "Drama"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": null
-    },
-    {
       "id": 1627840,
       "title": "Red Zone: Dead City",
       "date": "2027-01-14",
@@ -305,6 +285,26 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1627840.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=3Hd17-gjFNU"
+    },
+    {
+      "id": 1399459,
+      "title": "Eurotrash",
+      "date": "2026-12-31",
+      "rating": 0,
+      "overview": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
+      "tagline": null,
+      "runtime": 95,
+      "runtime_text": "1h 35m",
+      "genres": "Drama",
+      "genres_list": [
+        "Drama"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": null
     }
   ]
 }

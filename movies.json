@@ -15,7 +15,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1003596.png",
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -45,46 +45,46 @@
       "trailer": "https://www.youtube.com/watch?v=Pd_5BHyE6K8"
     },
     {
-      "id": 1562642,
-      "title": "Ghost Soldier",
-      "date": "2026-11-04",
-      "rating": 7.5,
-      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "tagline": "Heaven sent. Hell to pay.",
-      "runtime": 90,
-      "runtime_text": "1h 30m",
-      "genres": "Action • Thriller",
-      "genres_list": [
-        "Action",
-        "Thriller"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1562642.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
-    },
-    {
-      "id": 1457866,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "date": "2026-11-24",
+      "id": 1248832,
+      "title": "Digger",
+      "date": "2026-09-28",
       "rating": 7.3,
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "tagline": "Penniless, pitiless... principled.",
-      "runtime": 143,
-      "runtime_text": "2h 23m",
-      "genres": "Comedy • Crime",
+      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "tagline": "A man. A plan. A meltdown.",
+      "runtime": 129,
+      "runtime_text": "2h 9m",
+      "genres": "Comedy • Drama",
       "genres_list": [
         "Comedy",
-        "Crime"
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1457866.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1248832.jpg",
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1248832.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
+      "trailer": "https://www.youtube.com/watch?v=job8V254NAE"
+    },
+    {
+      "id": 1567605,
+      "title": "Ebenezer",
+      "date": "2026-11-11",
+      "rating": 7.4,
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "tagline": "Before he was Scrooge, he was…",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
+      "genres": "Fantasy • Comedy",
+      "genres_list": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1567605.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1567605.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
     }
   ],
   "trending": [
@@ -155,46 +155,46 @@
       "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
     },
     {
-      "id": 1248832,
-      "title": "Digger",
-      "date": "2026-09-28",
-      "rating": 7.4,
-      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "tagline": "A man. A plan. A meltdown.",
-      "runtime": 129,
-      "runtime_text": "2h 9m",
-      "genres": "Comedy • Drama",
+      "id": 1562642,
+      "title": "Ghost Soldier",
+      "date": "2026-11-04",
+      "rating": 7.5,
+      "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+      "tagline": "Heaven sent. Hell to pay.",
+      "runtime": 90,
+      "runtime_text": "1h 30m",
+      "genres": "Action • Thriller",
       "genres_list": [
-        "Comedy",
-        "Drama"
+        "Action",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1248832.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1562642.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=job8V254NAE"
+      "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc"
     },
     {
-      "id": 1567605,
-      "title": "Ebenezer",
-      "date": "2026-11-11",
-      "rating": 7.5,
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "tagline": "Before he was Scrooge, he was…",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Fantasy • Comedy",
+      "id": 1457866,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "date": "2026-11-24",
+      "rating": 7.2,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "tagline": "Penniless, pitiless... principled.",
+      "runtime": 143,
+      "runtime_text": "2h 23m",
+      "genres": "Comedy • Crime",
       "genres_list": [
-        "Fantasy",
-        "Comedy"
+        "Comedy",
+        "Crime"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1567605.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1457866.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
+      "trailer": "https://www.youtube.com/watch?v=fJH-wfSXnWg"
     }
   ],
   "anticipated": [

@@ -15,7 +15,7 @@
         "Action",
         "Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
       "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1003596.png",
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
@@ -45,27 +45,6 @@
       "trailer": "https://www.youtube.com/watch?v=Pd_5BHyE6K8"
     },
     {
-      "id": 1567605,
-      "title": "Ebenezer",
-      "date": "2026-11-11",
-      "rating": 7.5,
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "tagline": "Before he was Scrooge, he was…",
-      "runtime": 120,
-      "runtime_text": "2h 0m",
-      "genres": "Fantasy • Comedy",
-      "genres_list": [
-        "Fantasy",
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1567605.jpg",
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1567605.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
-    },
-    {
       "id": 1248832,
       "title": "Digger",
       "date": "2026-09-28",
@@ -85,6 +64,27 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1248832.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=job8V254NAE"
+    },
+    {
+      "id": 1567605,
+      "title": "Ebenezer",
+      "date": "2026-11-11",
+      "rating": 7.5,
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "tagline": "Before he was Scrooge, he was…",
+      "runtime": 120,
+      "runtime_text": "2h 0m",
+      "genres": "Fantasy • Comedy",
+      "genres_list": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1567605.jpg",
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1567605.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78"
     }
   ],
   "trending": [
@@ -111,28 +111,6 @@
       "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "date": "2026-11-18",
-      "rating": 7.6,
-      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-      "tagline": "Welcome to the Second Quarter Quell.",
-      "runtime": 159,
-      "runtime_text": "2h 39m",
-      "genres": "Science Fiction • Action • Adventure",
-      "genres_list": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
-    },
-    {
       "id": 969681,
       "title": "Spider-Man: Brand New Day",
       "date": "2026-07-29",
@@ -155,10 +133,32 @@
       "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU"
     },
     {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "date": "2026-11-18",
+      "rating": 7.6,
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+      "tagline": "Welcome to the Second Quarter Quell.",
+      "runtime": 159,
+      "runtime_text": "2h 39m",
+      "genres": "Science Fiction • Action • Adventure",
+      "genres_list": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1300968.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE"
+    },
+    {
       "id": 1421903,
       "title": "Werwulf",
       "date": "2026-12-24",
-      "rating": 7.6,
+      "rating": 7.5,
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "tagline": "Every nightmare has a beginning.",
       "runtime": 121,
@@ -175,135 +175,134 @@
       "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag"
     },
     {
-      "id": 791523,
-      "title": "Wildwood",
-      "date": "2026-10-22",
-      "rating": 8.2,
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "tagline": "How far would you go for those you love?",
-      "runtime": 132,
-      "runtime_text": "2h 12m",
-      "genres": "Animation • Fantasy • Adventure",
+      "id": 1400336,
+      "title": "Focker In-Law",
+      "date": "2026-11-21",
+      "rating": 6.8,
+      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "tagline": "Every family has its traditions.",
+      "runtime": 105,
+      "runtime_text": "1h 45m",
+      "genres": "Comedy • Romance",
       "genres_list": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
+        "Comedy",
+        "Romance"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3WtMvpa21veH78hTvXATpuyA2N.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/791523.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1400336.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII"
+      "trailer": "https://www.youtube.com/watch?v=9CKu3WoMYCg"
     }
   ],
   "anticipated": [
     {
-      "id": 1419019,
-      "title": "Dawn of Soengsang",
-      "date": "2026-12-31",
+      "id": 1440769,
+      "title": "The Beekeeper 2",
+      "date": "2027-01-13",
       "rating": 0,
-      "overview": "In the era when the communists ruled the city, the red zone of the struggle for power, hid the evil legend of the forest, roaring and fanging, occupying the haunted land for hundreds of years.",
-      "tagline": "The ultimate squad assembles!",
-      "runtime": 115,
-      "runtime_text": "1h 55m",
-      "genres": "Action • Horror • Adventure",
+      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+      "tagline": "He's been busy.",
+      "runtime": 116,
+      "runtime_text": "1h 56m",
+      "genres": "Action • Crime • Thriller",
       "genres_list": [
         "Action",
-        "Horror",
-        "Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/sOOxDsgDG8quEHXXf7iyFiA66YJ.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": null,
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=JIhs4ubu4LM"
-    },
-    {
-      "id": 1890369,
-      "title": "Gay Guy Straight Guy Situation",
-      "date": "2027-01-09",
-      "rating": 0,
-      "overview": "Two friends find themselves in an odd situation that ultimately deepens their connection.",
-      "tagline": "This is gonna ruin our friendship.",
-      "runtime": 125,
-      "runtime_text": "2h 5m",
-      "genres": "Comedy",
-      "genres_list": [
-        "Comedy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1890369.png",
-      "badge": null,
-      "trailer": null
-    },
-    {
-      "id": 1214368,
-      "title": "Golmaal 5",
-      "date": "2027-01-08",
-      "rating": 0,
-      "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
-      "tagline": "Five friends. One dream. A whole lot of chaos!",
-      "runtime": 150,
-      "runtime_text": "2h 30m",
-      "genres": "Action • Comedy • Horror",
-      "genres_list": [
-        "Action",
-        "Comedy",
-        "Horror"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1214368.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=lb8FebGKTIg"
-    },
-    {
-      "id": 1627840,
-      "title": "Red Zone: Dead City",
-      "date": "2027-01-14",
-      "rating": 0,
-      "overview": "Two weeks after a devastating zombie outbreak destroys their home, a resilient young woman and her band of refugees flee to a neighboring safe zone, only to be hunted by paranoid locals convinced the outsiders are harboring the lethal virus.",
-      "tagline": "Indonesia's Biggest Zombie Outbreak",
-      "runtime": 115,
-      "runtime_text": "1h 55m",
-      "genres": "Horror • Action • Fantasy • Thriller",
-      "genres_list": [
-        "Horror",
-        "Action",
-        "Fantasy",
+        "Crime",
         "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/uAg5MGUi6q3biapfxbFgWICpHXk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
       "backdrop": null,
       "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1627840.png",
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1440769.png",
       "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=3Hd17-gjFNU"
+      "trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI"
     },
     {
-      "id": 1399459,
-      "title": "Eurotrash",
-      "date": "2026-12-31",
-      "rating": 0,
-      "overview": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
+      "id": 1563588,
+      "title": "The Red Hangar",
+      "date": "2026-05-08",
+      "rating": 7.6,
+      "overview": "Chile, 1973. The military coup will force Jorge Silva, an Air Force captain, to face the unfolding horror. Inside a military base, he must choose between becoming part of the repression or helping those fighting to stay alive.",
       "tagline": null,
-      "runtime": 95,
-      "runtime_text": "1h 35m",
-      "genres": "Drama",
+      "runtime": 81,
+      "runtime_text": "1h 21m",
+      "genres": "Drama • History • Thriller",
       "genres_list": [
-        "Drama"
+        "Drama",
+        "History",
+        "Thriller"
       ],
-      "poster": "https://image.tmdb.org/t/p/w342/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/9s3ZMPt7IpxN7CvfqegDK5EWsUa.jpg",
       "backdrop": null,
       "backdrop_fg": null,
       "logo": null,
       "badge": null,
-      "trailer": null
+      "trailer": "https://www.youtube.com/watch?v=XT0Dd_ZUj9g"
+    },
+    {
+      "id": 621304,
+      "title": "Children of Blood and Bone",
+      "date": "2027-01-13",
+      "rating": 0,
+      "overview": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+      "tagline": "To defeat an empire, rise as one.",
+      "runtime": 146,
+      "runtime_text": "2h 26m",
+      "genres": "Fantasy • Action • Adventure",
+      "genres_list": [
+        "Fantasy",
+        "Action",
+        "Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/621304.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=a20LtkPALYM"
+    },
+    {
+      "id": 1804914,
+      "title": "Sending Spree",
+      "date": "2026-11-19",
+      "rating": 0,
+      "overview": "Michaela Kiersch goes on a global sending spree, becoming the first woman ever to climb both V15 boulders and 5.15 routes.",
+      "tagline": "Michaela Kiersch goes on a global sending spree",
+      "runtime": 20,
+      "runtime_text": "0h 20m",
+      "genres": "Documentary",
+      "genres_list": [
+        "Documentary"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/9ChBYzOgK7lkKZ8WJbOv0KFCqYy.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1804914.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk"
+    },
+    {
+      "id": 1520592,
+      "title": "River",
+      "date": "2027-01-14",
+      "rating": 0,
+      "overview": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+      "tagline": "Fear runs deep.",
+      "runtime": 93,
+      "runtime_text": "1h 33m",
+      "genres": "Horror • Thriller",
+      "genres_list": [
+        "Horror",
+        "Thriller"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1520592.png",
+      "badge": null,
+      "trailer": "https://www.youtube.com/watch?v=KsIH4VIRoB4"
     }
   ]
 }

@@ -17,7 +17,7 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/backdrops/1003596.jpg",
-      "backdrop_fg": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/cutouts/1003596.png",
+      "backdrop_fg": null,
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1003596.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
@@ -179,7 +179,7 @@
       "id": 1421903,
       "title": "Werwulf",
       "date": "2026-12-24",
-      "rating": 7.5,
+      "rating": 7.4,
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "tagline": "Every nightmare has a beginning.",
       "runtime": 121,
@@ -242,6 +242,27 @@
       "trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI"
     },
     {
+      "id": 1357301,
+      "title": "A Cool Fish 3",
+      "date": "2026-12-31",
+      "rating": 0,
+      "overview": "In the bustling heart of Lihu, a city where cheap goods spark global empires, a single unpaid debt sets off a chain reaction of quiet catastrophes.",
+      "tagline": null,
+      "runtime": 115,
+      "runtime_text": "1h 55m",
+      "genres": "Comedy • Crime",
+      "genres_list": [
+        "Comedy",
+        "Crime"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w342/y4b0h2WJ3C61pCZ1wt6CdZgivfC.jpg",
+      "backdrop": null,
+      "backdrop_fg": null,
+      "logo": null,
+      "badge": null,
+      "trailer": null
+    },
+    {
       "id": 621304,
       "title": "Children of Blood and Bone",
       "date": "2027-01-13",
@@ -283,26 +304,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1520592.png",
       "badge": null,
       "trailer": "https://www.youtube.com/watch?v=KsIH4VIRoB4"
-    },
-    {
-      "id": 1804914,
-      "title": "Sending Spree",
-      "date": "2026-11-19",
-      "rating": 0,
-      "overview": "Michaela Kiersch goes on a global sending spree, becoming the first woman ever to climb both V15 boulders and 5.15 routes.",
-      "tagline": "Michaela Kiersch goes on a global sending spree",
-      "runtime": 20,
-      "runtime_text": "0h 20m",
-      "genres": "Documentary",
-      "genres_list": [
-        "Documentary"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w342/9ChBYzOgK7lkKZ8WJbOv0KFCqYy.jpg",
-      "backdrop": null,
-      "backdrop_fg": null,
-      "logo": "https://cdn.jsdelivr.net/gh/m2018ohamed5555-byte/movies-widget@main/logos/1804914.png",
-      "badge": null,
-      "trailer": "https://www.youtube.com/watch?v=KJ345dGPHJk"
     }
   ]
 }
